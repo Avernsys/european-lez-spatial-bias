@@ -2,6 +2,7 @@
 
 > **Authors:** Doruk Yalcin, Damla Durukan, Onur Senturk, Elif Eroglu (Avernsys Labs, Avernsys Inc., Palo Alto, CA, USA)
 > **DOI:** [10.5281/zenodo.25769346](https://doi.org/10.5281/zenodo.25769346) · **Preprint (Combined):** [`paper/preprint_combined.pdf`](paper/preprint_combined.pdf) · **Separate Files:** [`paper/manuscript.pdf`](paper/manuscript.pdf) · [`paper/online_appendix.pdf`](paper/online_appendix.pdf)
+> **Paper Showcase:** [avernsys.com/research/european-lez-spatial-bias](https://avernsys.com/research/european-lez-spatial-bias) · **ResearchGate:** [Publication #420013457](https://www.researchgate.net/publication/420013457_Spatial_Control_Bias_and_Fleet_Dynamics_in_European_Low_Emission_Zones) · **Operational Summary:** [The Dispatch](https://avernsys.com/dispatch/european-low-emission-zones-fleet-impact)
 > **License:** Dual [`LICENSE`](LICENSE) (MIT code + ODbL 1.0 strictly isolated OpenStreetMap boundary tables)
 
 Replication code, exported tables, and publication figures for *Spatial Control Bias and Fleet Dynamics in European Low Emission Zones*. All empirical pipelines rely exclusively on open public air-quality, vehicle-registry, traffic, policy-boundary, and US Government Public Domain NASA POWER MERRA-2 meteorological archives.
