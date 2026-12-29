@@ -1,0 +1,47 @@
+country,donor_city_id,donor_city_label,pool_scope,n_stations,n_roadside,n_background,n_rural,n_industrial,first_date,last_date,mean_no2_ug_m3
+BE,eu_brugge,Bruges,western_northern_eu_non_lez,1,0,1,0,0,2018-01-01,2021-06-10,
+BE,eu_charleroi,Charleroi,western_northern_eu_non_lez,5,0,5,0,0,2018-01-01,2025-09-30,18.950013768758147
+BE,eu_liege,Liège,western_northern_eu_non_lez,5,0,5,0,0,2018-01-01,2025-09-30,18.10233645778217
+CH,eu_basel,Basel,western_northern_eu_non_lez,3,1,2,0,0,2018-01-01,2025-09-30,22.55272752472117
+CH,eu_bern,Bern,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,24.25867578297037
+CH,eu_lausanne,Lausanne,western_northern_eu_non_lez,1,1,0,0,0,2018-01-01,2025-09-30,26.145853413159013
+CH,eu_zurich,Zurich,western_northern_eu_non_lez,5,3,2,0,0,2018-01-01,2025-09-30,23.712739636761754
+DE,eu_bielefeld,Bielefeld,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,20.718246513780333
+DE,eu_kiel,Kiel,western_northern_eu_non_lez,2,2,0,0,0,2018-01-01,2025-09-30,34.67139243061189
+DE,eu_lubeck,Lübeck,western_northern_eu_non_lez,1,0,1,0,0,2018-01-01,2025-09-30,10.520229725190315
+DE,eu_nurnberg,Nuremberg,western_northern_eu_non_lez,3,2,1,0,0,2018-01-01,2025-09-30,27.567608399686016
+FI,eu_helsinki,Helsinki,western_northern_eu_non_lez,6,4,2,0,0,2018-01-01,2025-09-30,14.549085889208817
+FI,eu_tampere,Tampere,western_northern_eu_non_lez,3,2,1,0,0,2018-01-01,2025-09-30,11.228968214448027
+FI,eu_turku,Turku,western_northern_eu_non_lez,1,1,0,0,0,2018-01-01,2018-09-23,18.95547911280177
+FR,fr_amiens,Amiens,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2024-12-31,14.114137141971717
+FR,fr_brest,Brest,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2024-12-31,16.123843834396983
+FR,fr_caen,Caen,western_northern_eu_non_lez,3,1,2,0,0,2018-01-01,2024-12-31,14.520221215058124
+FR,fr_dijon,Dijon,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2024-12-31,15.202124067083677
+FR,fr_le_havre,Le Havre,western_northern_eu_non_lez,2,0,2,0,0,2018-01-01,2024-12-31,15.152197430091352
+FR,fr_limoges,Limoges,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2024-12-31,21.982350456320184
+FR,fr_metz,Metz,western_northern_eu_non_lez,1,0,1,0,0,2018-01-01,2024-12-31,15.414848643255226
+FR,fr_mulhouse,Mulhouse,western_northern_eu_non_lez,2,0,2,0,0,2018-01-01,2024-12-31,16.764466190169244
+FR,fr_nancy,Nancy,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2024-12-31,17.56580153511708
+FR,fr_rennes,Rennes,western_northern_eu_non_lez,3,2,1,0,0,2018-01-01,2024-12-31,19.428198789795314
+FR,fr_tours,Tours,western_northern_eu_non_lez,1,0,1,0,0,2018-01-01,2024-12-31,10.410096849370222
+GB,uk_belfast,Belfast,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,30.911687444583347
+GB,uk_chesterfield,Chesterfield,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,12.859215959379142
+GB,uk_hull,Kingston upon Hull,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,20.6308915120967
+GB,uk_leamington,Leamington Spa,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,14.123746079984373
+GB,uk_liverpool,Liverpool/Merseyside,western_northern_eu_non_lez,4,2,2,0,0,2018-01-01,2025-09-30,18.63640709161408
+GB,uk_middlesbrough,Teesside/Middlesbrough,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,14.268390640828455
+GB,uk_plymouth,Plymouth,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,15.835669640291664
+GB,uk_stoke,Stoke-on-Trent,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,29.75550358443787
+GB,uk_sunderland,Sunderland,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,13.505644824507394
+IE,eu_cork,Cork,western_northern_eu_non_lez,1,0,1,0,0,2018-02-21,2025-09-30,
+IE,eu_dublin,Dublin,western_northern_eu_non_lez,5,1,4,0,0,2018-01-01,2025-09-30,16.86292299231746
+LU,eu_luxembourg,Luxembourg City,western_northern_eu_non_lez,1,0,1,0,0,2018-01-01,2025-09-30,22.532011780460394
+NL,nl_dordrecht,Dordrecht,western_northern_eu_non_lez,1,0,1,0,0,2019-01-01,2024-12-31,16.596818503959486
+NL,nl_groningen,Groningen,western_northern_eu_non_lez,2,1,1,0,0,2019-01-01,2024-12-31,13.199078014473862
+NL,nl_heerlen,Heerlen,western_northern_eu_non_lez,1,1,0,0,0,2019-01-01,2024-12-31,18.564976209519436
+NL,nl_nijmegen,Nijmegen,western_northern_eu_non_lez,2,1,1,0,0,2019-01-01,2024-12-31,19.997456385231718
+NL,nl_ridderkerk,Ridderkerk,western_northern_eu_non_lez,1,1,0,0,0,2019-01-01,2024-12-31,25.481903927827457
+NL,nl_schiedam,Schiedam,western_northern_eu_non_lez,1,0,1,0,0,2019-01-01,2024-12-31,25.02232403369099
+NO,eu_kristiansand,Kristiansand,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,13.952822539135425
+NO,eu_stavanger,Stavanger,western_northern_eu_non_lez,2,1,1,0,0,2018-01-01,2025-09-30,13.19735230170223
+SE,eu_linkoping,Linköping,western_northern_eu_non_lez,1,0,1,0,0,2018-01-12,2021-11-21,13.153884461129003

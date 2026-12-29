@@ -1,0 +1,555 @@
+zone_id,raw_station_code,eoi_code,station_id,station_name,country,latitude,longitude,site_class,inside_polygon,signed_dist_m,signed_dist_km,ring_band,perimeter_straddle_flag,coord_source,polygon_version,polygon_license_class
+amsterdam_euro6_2022,NL49019,NL49019,amsterdam_NL49019,Amsterdam-Oude Schans,NL,52.372056,4.9044,urban_background,True,-3639.25,-3.63925,inside,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49017,NL49017,amsterdam_NL49017,Amsterdam-Stadhouderskade,NL,52.358039,4.8997,roadside_kerbside,True,-2100.97,-2.10097,inside,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49014,NL49014,amsterdam_NL49014,Amsterdam-Vondelpark,NL,52.359714,4.866208,urban_background,True,-1549.2,-1.5492,inside,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49012,NL49012,amsterdam_NL49012,Amsterdam-Van Diemenstraat,NL,52.389983,4.887811,roadside_kerbside,True,-1425.04,-1.42504,inside,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49003,NL49003,amsterdam_NL49003,Amsterdam-Nieuwendammerdijk,NL,52.389314,4.943822,urban_background,True,-1391.85,-1.39185,inside,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49002,NL49002,amsterdam_NL49002,Amsterdam-Haarlemmerweg,NL,52.385422,4.87575,roadside_kerbside,True,-1268.06,-1.26806,inside,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49020,NL49020,amsterdam_NL49020,Amsterdam-Jan van Galenstraat,NL,52.374786,4.860319,roadside_kerbside,True,-1115.81,-1.11581,inside,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49016,NL49016,amsterdam_NL49016,Amsterdam-Westerpark,NL,52.393972,4.870157,urban_background,True,-289.58,-0.28958,inside,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49007,NL49007,amsterdam_NL49007,Amsterdam-Einsteinweg,NL,52.381331,4.845233,roadside_kerbside,False,8.16,0.00816,0_2km,True,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49546,NL49546,amsterdam_NL49546,Zaanstad-Hemkade,NL,52.42023,4.83206,urban_background,False,2504.07,2.50407,2_4km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49022,NL49022,amsterdam_NL49022,Amsterdam-Ookmeer,NL,52.366811,4.793344,urban_background,False,3357.45,3.35745,2_4km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49021,NL49021,amsterdam_NL49021,Amsterdam -Kantershof,NL,52.320692,4.988397,urban_background,False,3358.35,3.35835,2_4km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49561,NL49561,amsterdam_NL49561,Badhoevedorp-Sloterweg,NL,52.334003,4.774006,urban_background,False,3726.01,3.72601,2_4km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49701,NL49701,amsterdam_NL49701,Zaandam-Wagenschotpad,NL,52.448011,4.816706,urban_background,False,4826.13,4.82613,4_15km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49704,NL49704,amsterdam_NL49704,Zaanstad-Hoogtij,NL,52.428,4.773,urban_background,False,6026.14,6.02614,4_15km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49565,NL49565,amsterdam_NL49565,Oude Meer-Aalsmeerderdijk,NL,52.28013,4.77082,urban_background,False,7110.07,7.11007,4_15km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49564,NL49564,amsterdam_NL49564,Hoofddorp-Hoofdweg,NL,52.32745,4.715071,urban_background,False,7784.55,7.78455,4_15km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+amsterdam_euro6_2022,NL49703,NL49703,amsterdam_NL49703,Spaarnwoude-Machineweg,NL,52.398437,4.728581,urban_background,False,7928.74,7.92874,4_15km,False,nl_rivm_luchtmeetnet_cc0,v2.0_2026-12-28,open_gov
+caz_bath,BHA4,,caz_bath_BHA4,Bath A4 Roadside,GB,51.390922,-2.35503,roadside_kerbside,False,9.52,0.00952,0_2km,True,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_birmingham,BMLD,,caz_birmingham_BMLD,Birmingham Ladywood,GB,52.481346,-1.918235,urban_background,True,-325.01,-0.32501,inside,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_birmingham,BIRR,,caz_birmingham_BIRR,Birmingham A4540 Roadside,GB,52.476145,-1.874978,roadside_kerbside,False,34.01,0.03401,0_2km,True,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_birmingham,AGRN,,caz_birmingham_AGRN,Birmingham Acocks Green,GB,52.437165,-1.829999,urban_background,False,4835.42,4.83542,4_15km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_birmingham,WBKP,,caz_birmingham_WBKP,West Bromwich Kenrick Park,GB,52.508342,-1.98607,urban_background,False,5138.24,5.13824,4_15km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_birmingham,BOLD,,caz_birmingham_BOLD,Oldbury Birmingham Road,GB,52.502436,-2.003497,roadside_kerbside,False,5839.46,5.83946,4_15km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_bradford,BDMA,,caz_bradford_BDMA,Bradford Mayo Avenue,GB,53.771245,-1.759774,roadside_kerbside,True,-21.41,-0.02141,inside,True,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_bristol,BR11,,caz_bristol_BR11,Bristol Temple Way,GB,51.457968,-2.583975,roadside_kerbside,True,-27.36,-0.02736,inside,True,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_bristol,BRS8,,caz_bristol_BRS8,Bristol St Paul's,GB,51.462839,-2.584482,urban_background,False,288.64,0.28864,0_2km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_portsmouth,POAR,,caz_portsmouth_POAR,Portsmouth Anglesea Road,GB,50.798339,-1.095558,roadside_kerbside,True,-192.59,-0.19259,inside,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+caz_portsmouth,PMTH,,caz_portsmouth_PMTH,Portsmouth,GB,50.82881,-1.068583,urban_background,False,1926.75,1.92675,0_2km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,open_gov
+lez_antwerp,BEGR801,BEGR801,lez_antwerp_BEGR801,42R801 - Borgerhout (gravimetric 90R801),BE,51.209663,4.431821,urban_background,True,-652.63,-0.65263,inside,False,be_ircel_wfs_realtime_colocated_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETR801,BETR801,lez_antwerp_BETR801,42R801 - Borgerhout,BE,51.209663,4.431821,urban_background,True,-652.63,-0.65263,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETR802,BETR802,lez_antwerp_BETR802,42R802 - Borgerhout,BE,51.209519,4.431792,roadside_kerbside,True,-650.95,-0.65095,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BELAL01,BELAL01,lez_antwerp_BELAL01,40AL01 - Linkeroever,BE,51.236194,4.385224,urban_background,True,-48.97,-0.04897,inside,True,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETM802,BETM802,lez_antwerp_BETM802,42M802 - Antwerpen,BE,51.26099,4.424399,urban_background,False,1889.61,1.88961,0_2km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETR891,BETR891,lez_antwerp_BETR891,40R891 - Antwerpen,BE,51.255807,4.38536,urban_background,False,2129.33,2.12933,2_4km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETR897,BETR897,lez_antwerp_BETR897,40R897 - Antwerpen,BE,51.250107,4.342105,urban_background,False,2772.12,2.77212,2_4km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BELHB23,BELHB23,lez_antwerp_BELHB23,40HB23 - Hoboken,BE,51.170298,4.341005,urban_background,False,4223.29,4.22329,4_15km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETR811,BETR811,lez_antwerp_BETR811,42R811 - Schoten,BE,51.252103,4.491362,urban_background,False,4230.24,4.23024,4_15km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETR893,BETR893,lez_antwerp_BETR893,42R893 - Antwerpen,BE,51.281378,4.385771,urban_background,False,4782.98,4.78298,4_15km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETR834,BETR834,lez_antwerp_BETR834,42R834 - Boom,BE,51.092,4.380104,urban_background,False,11363.39,11.36339,4_15km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_antwerp,BETR831,BETR831,lez_antwerp_BETR831,42R831 - Berendrecht,BE,51.348795,4.33971,urban_background,False,12803.75,12.80375,4_15km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETB006,BETB006,lez_brussels_BETB006,41B006 - Bruxelles (Parlement UE),BE,50.838631,4.374388,urban_background,True,-4564.31,-4.56431,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETB008,BETB008,lez_brussels_BETB008,41B008 - Brussel (Beliardstraat),BE,50.840789,4.376149,roadside_kerbside,True,-4322.85,-4.32285,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETB004,BETB004,lez_brussels_BETB004,41B004 - Bruxelles (Sainte-Catherine),BE,50.850811,4.348587,urban_background,True,-4176.62,-4.17662,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETR002,BETR002,lez_brussels_BETR002,41R002 - Ixelles,BE,50.825128,4.384719,urban_background,True,-3744.41,-3.74441,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETR001,BETR001,lez_brussels_BETR001,41R001 - Molenbeek-Saint-Jean,BE,50.849666,4.33382,urban_background,True,-3173.95,-3.17395,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETR012,BETR012,lez_brussels_BETR012,41R012 - Uccle,BE,50.796632,4.358539,urban_background,True,-2450.78,-2.45078,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETN043,BETN043,lez_brussels_BETN043,41N043 - Haren,BE,50.88356,4.382963,urban_background,True,-1534.74,-1.53474,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETMEU1,BETMEU1,lez_brussels_BETMEU1,41MEU1 - Meudon,BE,50.895101,4.392718,urban_background,True,-1012.78,-1.01278,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETWOL1,BETWOL1,lez_brussels_BETWOL1,41WOL1 (Brussels),BE,50.856713,4.425761,urban_background,True,-668.4,-0.6684,inside,False,be_ircel_wfs_annual_historical_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETB011,BETB011,lez_brussels_BETB011,41B011 - Berchem-Sainte-Agathe,BE,50.858031,4.288336,urban_background,True,-38.01,-0.03801,inside,True,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_brussels,BETR020,BETR020,lez_brussels_BETR020,42R020 - Vilvoorde,BE,50.941387,4.436721,urban_background,False,3687.11,3.68711,2_4km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_ghent,BEGR701,BEGR701,lez_ghent_BEGR701,44R701 - Gent (gravimetric 90R701),BE,51.058448,3.729254,urban_background,True,-543.18,-0.54318,inside,False,be_ircel_wfs_realtime_colocated_ccby4,v2.0_2026-12-28,open_gov
+lez_ghent,BETR701,BETR701,lez_ghent_BETR701,44R701 - Gent,BE,51.058448,3.729254,urban_background,True,-543.18,-0.54318,inside,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_ghent,BETR721,BETR721,lez_ghent_BETR721,44R721 - Wondelgem,BE,51.088958,3.716119,urban_background,False,2451.1,2.4511,2_4km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_ghent,BETR710,BETR710,lez_ghent_BETR710,44R710 - Destelbergen,BE,51.061278,3.775262,urban_background,False,2579.0,2.579,2_4km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_ghent,BETR731,BETR731,lez_ghent_BETR731,44R731 - Evergem,BE,51.124691,3.739504,urban_background,False,6366.4,6.3664,4_15km,False,be_ircel_wfs_realtime_ccby4,v2.0_2026-12-28,open_gov
+lez_lyon,FR20062,FR20062,lez_lyon_FR20062,LYON Centre,FR,45.757732,4.854214,urban_background,True,-2730.39,-2.73039,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20070,FR20070,lez_lyon_FR20070,LYON TRAFIC JAURES,FR,45.749695,4.844389,urban_background,True,-1869.3,-1.8693,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20019,FR20019,lez_lyon_FR20019,GRANDCLEMENT,FR,45.75836,4.886214,roadside_kerbside,True,-1783.11,-1.78311,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20017,FR20017,lez_lyon_FR20017,GERLAND,FR,45.73529,4.829794,urban_background,True,-1156.68,-1.15668,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20069,FR20069,lez_lyon_FR20069,Lyon Périphérique,FR,45.77482,4.898572,urban_background,True,-39.09,-0.03909,inside,True,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20013,FR20013,lez_lyon_FR20013,A7 SUD LYONNAIS,FR,45.720024,4.818156,roadside_kerbside,False,5.03,0.00503,0_2km,True,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20046,FR20046,lez_lyon_FR20046,VAULX EN VELIN,FR,45.7789,4.9247,urban_background,False,1899.76,1.89976,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20029,FR20029,lez_lyon_FR20029,FEYZIN STADE,FR,45.6639,4.8459,industrial,False,3478.58,3.47858,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20047,FR20047,lez_lyon_FR20047,COTIERE AIN,FR,45.823223,4.953958,urban_background,False,6049.53,6.04953,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20037,FR20037,lez_lyon_FR20037,TERNAY,FR,45.6019,4.8022,urban_background,False,10874.86,10.87486,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_lyon,FR20048,FR20048,lez_lyon_FR20048,SAINT EXUPERY,FR,45.7533,5.0722,urban_background,False,12484.35,12.48435,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES0118A,ES0118A,lez_madrid_almendra_7dist_ES0118A,Escuelas Aguirre,ES,40.421553,-3.682316,roadside_kerbside,True,-1948.55,-1.94855,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1938A,ES1938A,lez_madrid_almendra_7dist_ES1938A,Castellana,ES,40.43989,-3.690373,roadside_kerbside,True,-1718.21,-1.71821,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1939A,ES1939A,lez_madrid_almendra_7dist_ES1939A,Parque del Retiro,ES,40.414444,-3.6825,urban_background,True,-1693.78,-1.69378,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES0120A,ES0120A,lez_madrid_almendra_7dist_ES0120A,Ramón y Cajal,ES,40.451473,-3.677349,roadside_kerbside,True,-1219.78,-1.21978,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1937A,ES1937A,lez_madrid_almendra_7dist_ES1937A,Méndez Álvaro,ES,40.398099,-3.686814,urban_background,True,-1074.78,-1.07478,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1940A,ES1940A,lez_madrid_almendra_7dist_ES1940A,Plaza Castilla,ES,40.465584,-3.688745,roadside_kerbside,True,-960.99,-0.96099,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1422A,ES1422A,lez_madrid_almendra_7dist_ES1422A,Plaza del Carmen,ES,40.419209,-3.703166,urban_background,True,-806.1,-0.8061,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1525A,ES1525A,lez_madrid_almendra_7dist_ES1525A,Cuatro Caminos,ES,40.445544,-3.70713,roadside_kerbside,True,-198.59,-0.19859,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES0115A,ES0115A,lez_madrid_almendra_7dist_ES0115A,Plaza de España,ES,40.423882,-3.712257,roadside_kerbside,False,65.1,0.0651,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1521A,ES1521A,lez_madrid_almendra_7dist_ES1521A,Barrio del Pilar,ES,40.478232,-3.711536,roadside_kerbside,False,771.63,0.77163,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES0126A,ES0126A,lez_madrid_almendra_7dist_ES0126A,Farolillo,ES,40.394782,-3.731836,urban_background,False,1098.49,1.09849,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1943A,ES1943A,lez_madrid_almendra_7dist_ES1943A,Plaza Elíptica,ES,40.385034,-3.718768,roadside_kerbside,False,1491.08,1.49108,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1426A,ES1426A,lez_madrid_almendra_7dist_ES1426A,Moratalaz,ES,40.407952,-3.64531,roadside_kerbside,False,1491.76,1.49176,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1944A,ES1944A,lez_madrid_almendra_7dist_ES1944A,Sanchinarro,ES,40.494201,-3.660517,urban_background,False,1572.19,1.57219,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES0124A,ES0124A,lez_madrid_almendra_7dist_ES0124A,Arturo Soria,ES,40.440046,-3.639242,urban_background,False,1696.09,1.69609,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1532A,ES1532A,lez_madrid_almendra_7dist_ES1532A,Vallecas,ES,40.388148,-3.651529,urban_background,False,1874.67,1.87467,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1947A,ES1947A,lez_madrid_almendra_7dist_ES1947A,Tres Olivos,ES,40.500548,-3.689731,urban_background,False,2051.37,2.05137,2_4km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1193A,ES1193A,lez_madrid_almendra_7dist_ES1193A,Casa de Campo,ES,40.419358,-3.747345,urban_background,False,2125.27,2.12527,2_4km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES0125A,ES0125A,lez_madrid_almendra_7dist_ES0125A,Villaverde,ES,40.347147,-3.713317,urban_background,False,4388.43,4.38843,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1893A,ES1893A,lez_madrid_almendra_7dist_ES1893A,Parque Juan Carlos I (hist.),ES,40.4567,-3.6095,urban_background,False,4514.04,4.51404,4_15km,False,es_madrid_historical_registry,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1946A,ES1946A,lez_madrid_almendra_7dist_ES1946A,Juan Carlos I,ES,40.465144,-3.609031,urban_background,False,4735.28,4.73528,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1941A,ES1941A,lez_madrid_almendra_7dist_ES1941A,Ensanche de Vallecas,ES,40.373012,-3.612139,urban_background,False,5603.43,5.60343,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1894A,ES1894A,lez_madrid_almendra_7dist_ES1894A,Ensanche de Vallecas (hist.),ES,40.3728,-3.6122,urban_background,False,5610.65,5.61065,4_15km,False,es_madrid_historical_registry,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1942A,ES1942A,lez_madrid_almendra_7dist_ES1942A,Urb. Embajada,ES,40.462363,-3.580565,urban_background,False,7040.77,7.04077,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1645A,ES1645A,lez_madrid_almendra_7dist_ES1645A,Barajas Pueblo,ES,40.476918,-3.580026,urban_background,False,7434.68,7.43468,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_almendra_7dist,ES1945A,ES1945A,lez_madrid_almendra_7dist_ES1945A,El Pardo,ES,40.51807,-3.77461,urban_background,False,7462.33,7.46233,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1422A,ES1422A,lez_madrid_central_2018_ES1422A,Plaza del Carmen,ES,40.419209,-3.703166,urban_background,True,-763.77,-0.76377,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES0115A,ES0115A,lez_madrid_central_2018_ES0115A,Plaza de España,ES,40.423882,-3.712257,roadside_kerbside,False,83.66,0.08366,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES0118A,ES0118A,lez_madrid_central_2018_ES0118A,Escuelas Aguirre,ES,40.421553,-3.682316,roadside_kerbside,False,826.16,0.82616,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1939A,ES1939A,lez_madrid_central_2018_ES1939A,Parque del Retiro,ES,40.414444,-3.6825,urban_background,False,958.82,0.95882,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1937A,ES1937A,lez_madrid_central_2018_ES1937A,Méndez Álvaro,ES,40.398099,-3.686814,urban_background,False,1214.42,1.21442,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1938A,ES1938A,lez_madrid_central_2018_ES1938A,Castellana,ES,40.43989,-3.690373,roadside_kerbside,False,1450.54,1.45054,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1525A,ES1525A,lez_madrid_central_2018_ES1525A,Cuatro Caminos,ES,40.445544,-3.70713,roadside_kerbside,False,1756.92,1.75692,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES0126A,ES0126A,lez_madrid_central_2018_ES0126A,Farolillo,ES,40.394782,-3.731836,urban_background,False,2021.66,2.02166,2_4km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1943A,ES1943A,lez_madrid_central_2018_ES1943A,Plaza Elíptica,ES,40.385034,-3.718768,roadside_kerbside,False,2488.4,2.4884,2_4km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1193A,ES1193A,lez_madrid_central_2018_ES1193A,Casa de Campo,ES,40.419358,-3.747345,urban_background,False,2646.77,2.64677,2_4km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES0120A,ES0120A,lez_madrid_central_2018_ES0120A,Ramón y Cajal,ES,40.451473,-3.677349,roadside_kerbside,False,3086.65,3.08665,2_4km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1426A,ES1426A,lez_madrid_central_2018_ES1426A,Moratalaz,ES,40.407952,-3.64531,roadside_kerbside,False,4000.94,4.00094,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1532A,ES1532A,lez_madrid_central_2018_ES1532A,Vallecas,ES,40.388148,-3.651529,urban_background,False,4173.64,4.17364,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1940A,ES1940A,lez_madrid_central_2018_ES1940A,Plaza Castilla,ES,40.465584,-3.688745,roadside_kerbside,False,4231.91,4.23191,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES0124A,ES0124A,lez_madrid_central_2018_ES0124A,Arturo Soria,ES,40.440046,-3.639242,urban_background,False,4703.7,4.7037,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1521A,ES1521A,lez_madrid_central_2018_ES1521A,Barrio del Pilar,ES,40.478232,-3.711536,roadside_kerbside,False,5328.69,5.32869,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES0125A,ES0125A,lez_madrid_central_2018_ES0125A,Villaverde,ES,40.347147,-3.713317,urban_background,False,6504.01,6.50401,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1893A,ES1893A,lez_madrid_central_2018_ES1893A,Parque Juan Carlos I (hist.),ES,40.4567,-3.6095,urban_background,False,7761.35,7.76135,4_15km,False,es_madrid_historical_registry,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1941A,ES1941A,lez_madrid_central_2018_ES1941A,Ensanche de Vallecas,ES,40.373012,-3.612139,urban_background,False,7906.86,7.90686,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1894A,ES1894A,lez_madrid_central_2018_ES1894A,Ensanche de Vallecas (hist.),ES,40.3728,-3.6122,urban_background,False,7914.03,7.91403,4_15km,False,es_madrid_historical_registry,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1944A,ES1944A,lez_madrid_central_2018_ES1944A,Sanchinarro,ES,40.494201,-3.660517,urban_background,False,7987.25,7.98725,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1947A,ES1947A,lez_madrid_central_2018_ES1947A,Tres Olivos,ES,40.500548,-3.689731,urban_background,False,8009.3,8.0093,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1946A,ES1946A,lez_madrid_central_2018_ES1946A,Juan Carlos I,ES,40.465144,-3.609031,urban_background,False,8260.83,8.26083,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1942A,ES1942A,lez_madrid_central_2018_ES1942A,Urb. Embajada,ES,40.462363,-3.580565,urban_background,False,10248.78,10.24878,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1945A,ES1945A,lez_madrid_central_2018_ES1945A,El Pardo,ES,40.51807,-3.77461,urban_background,False,11026.54,11.02654,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+lez_madrid_central_2018,ES1645A,ES1645A,lez_madrid_central_2018_ES1645A,Barajas Pueblo,ES,40.476918,-3.580026,urban_background,False,11038.91,11.03891,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,open_gov
+london_wave1_central,NB1,,london_NB1,Westminster - Strand (Northbank BID),GB,51.51197,-0.116713,roadside_kerbside,True,-1855.56,-1.85556,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CT2,,london_CT2,City of London - Farringdon Street,GB,51.514525,-0.104516,roadside_kerbside,True,-1701.62,-1.70162,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WM5,,london_WM5,Westminster - Covent Garden,GB,51.511977,-0.121627,urban_background,True,-1675.62,-1.67562,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CE2,,london_CE2,Waterloo Place (The Crown Estate),GB,51.507582,-0.133068,roadside_kerbside,True,-1250.49,-1.25049,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,IM1,,london_IM1,Camden - Holborn (Bee Midtown),GB,51.517368,-0.120195,roadside_kerbside,True,-1244.84,-1.24484,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CT6,,london_CT6,City of London - Walbrook Wharf,GB,51.510499,-0.091634,roadside_kerbside,True,-1134.11,-1.13411,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CE1,,london_CE1,Regent Street facade (The Crown Estate),GB,51.511182,-0.139114,roadside_kerbside,True,-1024.48,-1.02448,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CT4,,london_CT4,City of London - Beech Street,GB,51.520225,-0.096106,roadside_kerbside,True,-861.87,-0.86187,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CT8,,london_CT8,City of London - Upper Thames Street,GB,51.509544,-0.087357,roadside_kerbside,True,-852.19,-0.85219,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WMB,,london_WMB,Westminster - Oxford Street East,GB,51.516066,-0.135164,roadside_kerbside,True,-846.9,-0.8469,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WMC,,london_WMC,Westminster - Cavendish Square,GB,51.516802,-0.145657,roadside_kerbside,True,-667.06,-0.66706,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BL0,,london_BL0,Camden - Bloomsbury,GB,51.522287,-0.125848,urban_background,True,-642.55,-0.64255,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GV2,,london_GV2,Westminster - Duke Street (Grosvenor),GB,51.513,-0.150913,roadside_kerbside,True,-464.29,-0.46429,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WM0,,london_WM0,Westminster - Horseferry Road,GB,51.494681,-0.131938,urban_background,True,-416.79,-0.41679,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WM6,,london_WM6,Westminster - Oxford Street,GB,51.513929,-0.152793,roadside_kerbside,True,-373.05,-0.37305,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CT3,,london_CT3,City of London - The Aldgate School,GB,51.513847,-0.077766,urban_background,True,-266.38,-0.26638,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,SK6,,london_SK6,Southwark - Elephant and Castle,GB,51.493156,-0.101527,urban_background,True,-33.8,-0.0338,inside,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,SK8,,london_SK8,Southwark - Tower Bridge Road,GB,51.501391,-0.078203,roadside_kerbside,False,1.05,0.00105,0_2km,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CD9,,london_CD9,Camden - Euston Road,GB,51.527975,-0.128774,roadside_kerbside,False,4.09,0.00409,0_2km,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,MR8,,london_MR8,Marylebone Road - BAM,GB,51.522509,-0.154622,roadside_kerbside,False,8.07,0.00807,0_2km,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,MY1,,london_MY1,Westminster - Marylebone Road,GB,51.52254,-0.15459,roadside_kerbside,False,10.71,0.01071,0_2km,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,MY7,,london_MY7,Westminster - Marylebone Road FDMS,GB,51.52254,-0.15459,roadside_kerbside,False,10.71,0.01071,0_2km,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HK6,,london_HK6,Hackney - Old Street,GB,51.526454,-0.08491,roadside_kerbside,False,38.71,0.03871,0_2km,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,LB5,,london_LB5,Lambeth - Bondway Interchange,GB,51.485487,-0.124545,urban_background,False,126.5,0.1265,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WMA,,london_WMA,Westminster - Buckingham Palace Road,GB,51.493233,-0.147392,roadside_kerbside,False,452.26,0.45226,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WMD,,london_WMD,Westminster - Elizabeth Bridge,GB,51.492248,-0.147115,roadside_kerbside,False,494.05,0.49405,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,KX4,,london_KX4,Camden - Coopers Lane,GB,51.533238,-0.129594,industrial,False,529.91,0.52991,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GV1,,london_GV1,Westminster - Ebury Street (Grosvenor),GB,51.493492,-0.149906,roadside_kerbside,False,577.01,0.57701,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WAA,,london_WAA,Wandsworth - Battersea,GB,51.47944,-0.141787,roadside_kerbside,False,1345.43,1.34543,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,SKA,,london_SKA,Southwark - Lower Road,GB,51.49656,-0.05305,roadside_kerbside,False,1824.85,1.82485,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TH2,,london_TH2,Tower Hamlets - Mile End Road,GB,51.522546,-0.042082,roadside_kerbside,False,2232.9,2.2329,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,SKB,,london_SKB,Southwark - Vicarage Grove,GB,51.47358,-0.087782,roadside_kerbside,False,2261.12,2.26112,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,SK5,,london_SK5,Southwark - A2 Old Kent Road,GB,51.480499,-0.059553,roadside_kerbside,False,2367.78,2.36778,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,SK9,,london_SK9,Southwark - A2 Old Kent Road FIDAS,GB,51.480499,-0.059553,roadside_kerbside,False,2367.78,2.36778,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,LB4,,london_LB4,Lambeth - Brixton Road,GB,51.464114,-0.114581,roadside_kerbside,False,2505.82,2.50582,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,IS2,,london_IS2,Islington - Holloway Road,GB,51.555378,-0.116146,roadside_kerbside,False,2670.71,2.67071,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CD1,,london_CD1,Camden - Swiss Cottage,GB,51.544219,-0.175284,roadside_kerbside,False,2714.71,2.71471,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,IS6,,london_IS6,Islington - Arsenal,GB,51.557895,-0.106989,urban_background,False,2900.84,2.90084,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,KC1,,london_KC1,Kensington and Chelsea - North Ken,GB,51.521047,-0.213492,urban_background,False,3235.71,3.23571,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,KF1,,london_KF1,Kensington and Chelsea - North Ken FIDAS,GB,51.521047,-0.213492,urban_background,False,3235.72,3.23572,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TH5,,london_TH5,Tower Hamlets - Victoria Park,GB,51.539933,-0.033174,urban_background,False,3605.48,3.60548,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,LW2,,london_LW2,Lewisham - New Cross,GB,51.474954,-0.039641,roadside_kerbside,False,3773.61,3.77361,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WAC,,london_WAC,Lavender Hill,GB,51.46369,-0.166713,roadside_kerbside,False,3788.09,3.78809,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BT8,,london_BT8,Brent - ARK Franklin Primary Academy,GB,51.532405,-0.217719,roadside_kerbside,False,3853.41,3.85341,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,LW5,,london_LW5,Lewisham - Deptford,GB,51.479531,-0.025261,urban_background,False,4303.66,4.30366,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TH4,,london_TH4,Tower Hamlets - Blackwall,GB,51.515046,-0.008418,roadside_kerbside,False,4424.49,4.42449,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TH6,,london_TH6,Tower Hamlets - Millwall Park,GB,51.489134,-0.012977,urban_background,False,4711.35,4.71135,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,NM2,,london_NM2,Newham - Cam Road,GB,51.537598,-0.002138,roadside_kerbside,False,5389.53,5.38953,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WA2,,london_WA2,Wandsworth - Wandsworth Town Hall,GB,51.456962,-0.191074,urban_background,False,5418.78,5.41878,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GR7,,london_GR7,Greenwich - Blackheath,GB,51.472504,-0.012381,roadside_kerbside,False,5467.9,5.4679,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TL4,,london_TL4,Greenwich - Tunnel Avenue,GB,51.495057,0.004107,roadside_kerbside,False,5618.61,5.61861,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,LW4,,london_LW4,Lewisham - Loampit Vale,GB,51.464691,-0.016068,roadside_kerbside,False,5760.24,5.76024,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GN5,,london_GN5,Greenwich - Trafalgar Road (Hoskins St),GB,51.483907,0.000407,roadside_kerbside,False,5785.13,5.78513,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HG4,,london_HG4,Haringey  - Priory Park South,GB,51.583977,-0.1254,urban_background,False,5913.92,5.91392,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WA9,,london_WA9,Wandsworth - Putney,GB,51.465033,-0.215825,urban_background,False,5924.47,5.92447,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,RI2,,london_RI2,Richmond Upon Thames - Barnes Wetlands,GB,51.476168,-0.230427,urban_background,False,5986.18,5.98618,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HP1,,london_HP1,Lewisham - Honor Oak Park,GB,51.449673,-0.037415,urban_background,False,6009.43,6.00943,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BT6,,london_BT6,Brent - John Keble Primary School,GB,51.537799,-0.247793,roadside_kerbside,False,6011.08,6.01108,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,NM3,,london_NM3,Newham - Wren Close,GB,51.514727,0.014554,urban_background,False,6019.26,6.01926,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WA8,,london_WA8,Wandsworth - Putney High Street Facade,GB,51.463721,-0.21589,roadside_kerbside,False,6031.46,6.03146,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WA7,,london_WA7,Wandsworth - Putney High Street,GB,51.463429,-0.215871,roadside_kerbside,False,6053.83,6.05383,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GN6,,london_GN6,Greenwich - John Harrison Way,GB,51.493775,0.01078,roadside_kerbside,False,6102.67,6.10267,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TL5,,london_TL5,Newham - Hoola Tower,GB,51.508198,0.015002,roadside_kerbside,False,6103.44,6.10344,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,RI1,,london_RI1,Richmond Upon Thames - Castelnau,GB,51.480189,-0.237335,roadside_kerbside,False,6215.99,6.21599,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EI3,,london_EI3,Ealing - Acton Vale,GB,51.503853,-0.254668,urban_background,False,6280.8,6.2808,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,LB6,,london_LB6,Lambeth - Streatham Green,GB,51.428213,-0.131869,urban_background,False,6495.15,6.49515,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TL6,,london_TL6,Newham - Britannia Gate,GB,51.503858,0.020574,roadside_kerbside,False,6559.23,6.55923,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GR8,,london_GR8,Greenwich - Woolwich Flyover,GB,51.486884,0.017901,roadside_kerbside,False,6797.59,6.79759,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BT5,,london_BT5,Brent - Neasden Lane,GB,51.552656,-0.248774,urban_background,False,6808.6,6.8086,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EA8,,london_EA8,Ealing - Horn Lane,GB,51.518948,-0.265617,industrial,False,6837.53,6.83753,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EI8,,london_EI8,Ealing - Horn Lane TEOM,GB,51.518916,-0.265652,industrial,False,6839.92,6.83992,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EI1,,london_EI1,Ealing - Western Avenue,GB,51.523608,-0.265503,roadside_kerbside,False,6855.79,6.85579,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,WAB,,london_WAB,Wandsworth - Tooting High Street,GB,51.429331,-0.166524,roadside_kerbside,False,7019.66,7.01966,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,LW1,,london_LW1,Lewisham - Catford,GB,51.445468,-0.020266,urban_background,False,7092.17,7.09217,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BT4,,london_BT4,Brent - Ikea,GB,51.552476,-0.258089,roadside_kerbside,False,7356.4,7.3564,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HG1,,london_HG1,Haringey - Haringey Town Hall,GB,51.599302,-0.068218,roadside_kerbside,False,7955.61,7.95561,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CR5,,london_CR5,Croydon - Norbury,GB,51.411349,-0.12311,roadside_kerbside,False,8334.69,8.33469,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CR8,,london_CR8,Croydon - Norbury Manor,GB,51.410015,-0.12752,urban_background,False,8493.03,8.49303,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EA6,,london_EA6,Ealing - Hanger Lane Gyratory,GB,51.53085,-0.292488,roadside_kerbside,False,8814.88,8.81488,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ME2,,london_ME2,Merton - Merton Road,GB,51.416138,-0.192231,roadside_kerbside,False,9147.58,9.14758,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EN5,,london_EN5,Enfield - Bowes Primary School,GB,51.613865,-0.125338,roadside_kerbside,False,9203.26,9.20326,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GR9,,london_GR9,Greenwich - Westhorne Avenue,GB,51.456357,0.040725,roadside_kerbside,False,9562.94,9.56294,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,RB4,,london_RB4,Redbridge - Gardner Close,GB,51.57661,0.030858,roadside_kerbside,False,9614.12,9.61412,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EN4,,london_EN4,Enfield - Derby Road,GB,51.614864,-0.050766,roadside_kerbside,False,10003.32,10.00332,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,KT6,,london_KT6,Kingston Upon Thames - Kingston Vale,GB,51.435501,-0.25703,roadside_kerbside,False,10276.29,10.27629,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GN0,,london_GN0,Greenwich - A206 Burrage Grove,GB,51.490532,0.074003,roadside_kerbside,False,10473.38,10.47338,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ME9,,london_ME9,Merton - Morden Civic Centre 2,GB,51.40162,-0.195892,roadside_kerbside,False,10684.74,10.68474,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ST5,,london_ST5,Sutton - Beddington Lane north,GB,51.389287,-0.141662,urban_background,False,10874.06,10.87406,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ST8,,london_ST8,Sutton - Beddington Lane,GB,51.383565,-0.136418,industrial,False,11470.07,11.47007,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GR4,,london_GR4,Greenwich - Eltham,GB,51.45258,0.070766,urban_background,False,11611.97,11.61197,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GN3,,london_GN3,Greenwich - Plumstead High Street,GB,51.486957,0.095111,roadside_kerbside,False,11987.31,11.98731,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,RB7,,london_RB7,Redbridge - Ley Street,GB,51.569484,0.082907,urban_background,False,12224.39,12.22439,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GN4,,london_GN4,Greenwich - Fiveways Sidcup Rd A20,GB,51.434663,0.064222,roadside_kerbside,False,12229.9,12.2299,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BY7,,london_BY7,Bromley - Harwood Avenue,GB,51.405546,0.018882,roadside_kerbside,False,12274.49,12.27449,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GB0,,london_GB0,Greenwich - Falconwood FDMS,GB,51.4563,0.085606,roadside_kerbside,False,12388.39,12.38839,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,GB6,,london_GB6,Greenwich - Falconwood,GB,51.4563,0.085606,roadside_kerbside,False,12388.39,12.38839,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CR9,,london_CR9,Croydon - Park Lane,GB,51.373953,-0.096764,roadside_kerbside,False,12609.51,12.60951,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ST9,,london_ST9,Sutton - Beddington Village,GB,51.371201,-0.131949,roadside_kerbside,False,12820.93,12.82093,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EN1,,london_EN1,Enfield - Bush Hill Park,GB,51.645037,-0.06618,urban_background,False,12899.02,12.89902,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,CR7,,london_CR7,Croydon - Purley Way A23,GB,51.362231,-0.117605,roadside_kerbside,False,13800.05,13.80005,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,RHG,,london_RHG,Richmond Upon Thames - Chertsey Road,GB,51.453142,-0.341218,roadside_kerbside,False,14034.87,14.03487,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,KT5,,london_KT5,Kingston Upon Thames - Cromwell Road,GB,51.412308,-0.296585,roadside_kerbside,False,14042.54,14.04254,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HR1,,london_HR1,Harrow - Stanmore,GB,51.617327,-0.298775,urban_background,False,14200.0,14.2,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BG2,,london_BG2,Barking and Dagenham - Scrattons Farm,GB,51.529389,0.132857,urban_background,False,14312.4,14.3124,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ST4,,london_ST4,Sutton - Wallington,GB,51.35866,-0.149724,roadside_kerbside,False,14324.53,14.32453,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ST6,,london_ST6,Sutton - Worcester Park,GB,51.377923,-0.240414,roadside_kerbside,False,14530.59,14.53059,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BQ7,,london_BQ7,Bexley - Belvedere West,GB,51.494649,0.137279,urban_background,False,14722.74,14.72274,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BQ8,,london_BQ8,Bexley - Belvedere West FDMS,GB,51.494649,0.137279,urban_background,False,14722.76,14.72276,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HR2,,london_HR2,Harrow - Pinner Road,GB,51.588417,-0.362989,roadside_kerbside,False,15654.58,15.65458,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TD5,,london_TD5,London Teddington Bushy Park,GB,51.425256,-0.345608,urban_background,False,15772.97,15.77297,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,KT4,,london_KT4,Kingston Upon Thames - Tolworth Broadway,GB,51.379312,-0.281259,roadside_kerbside,False,16081.9,16.0819,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BX2,,london_BX2,Bexley - Belvedere,GB,51.49061,0.158914,urban_background,False,16276.49,16.27649,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BX0,,london_BX0,Bexley - Belvedere FDMS,GB,51.49061,0.158914,urban_background,False,16276.52,16.27652,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,EN7,,london_EN7,Enfield - Prince of Wales School,GB,51.668643,-0.022007,urban_background,False,16299.19,16.29919,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BG1,,london_BG1,Barking and Dagenham - Rush Green,GB,51.563752,0.177891,urban_background,False,18160.7,18.1607,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HV3,,london_HV3,Havering - Romford,GB,51.572976,0.179079,roadside_kerbside,False,18551.7,18.5517,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BQ9,,london_BQ9,Bexley - Slade Green Fidas,GB,51.465983,0.184877,urban_background,False,18584.98,18.58498,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BX1,,london_BX1,Bexley - Slade Green,GB,51.465983,0.184877,urban_background,False,18584.98,18.58498,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,BX9,,london_BX9,Bexley - Slade Green FDMS,GB,51.465983,0.184877,urban_background,False,18584.98,18.58498,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HV1,,london_HV1,Havering - Rainham,GB,51.520787,0.205461,roadside_kerbside,False,19277.59,19.27759,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,LH0,,london_LH0,Hillingdon - Harlington,GB,51.48878,-0.441627,urban_background,False,19334.68,19.33468,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,HI0,,london_HI0,Hillingdon - Keats Way,GB,51.496309,-0.460826,urban_background,False,20532.44,20.53244,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ZR2,,london_ZR2,Dartford Roadside 2 - Town Centre,GB,51.44267,0.216186,roadside_kerbside,False,21427.33,21.42733,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,RG7,,london_RG7,Reigate and Banstead - A23 Hooley,GB,51.292471,-0.154121,roadside_kerbside,False,21673.97,21.67397,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TK8,,london_TK8,Thurrock - London Road (Purfleet),GB,51.478697,0.255133,roadside_kerbside,False,23083.51,23.08351,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ZR4,,london_ZR4,Dartford - St Clements 2,GB,51.448824,0.279379,roadside_kerbside,False,25422.12,25.42212,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ZR3,,london_ZR3,Dartford Roadside 3 - Bean Interchange,GB,51.431545,0.280461,roadside_kerbside,False,26054.44,26.05444,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TK1,,london_TK1,Thurrock - London Road (Grays),GB,51.477076,0.317938,urban_background,False,27421.98,27.42198,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,RG8,,london_RG8,Reigate and Banstead - Earlswood Depot,GB,51.221102,-0.172887,industrial,False,29708.35,29.70835,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TK9,,london_TK9,Thurrock - Dock Road Tilbury,GB,51.463807,0.352142,roadside_kerbside,False,30007.21,30.00721,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ZV2,,london_ZV2,Sevenoaks - Bat and Ball,GB,51.288768,0.193421,roadside_kerbside,False,30009.55,30.00955,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,ZV1,,london_ZV1,Sevenoaks - Greatness Park,GB,51.289391,0.201437,urban_background,False,30320.14,30.32014,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,MW2,,london_MW2,Windsor and Maidenhead - Clarence Road,GB,51.480179,-0.623808,roadside_kerbside,False,31986.72,31.98672,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave1_central,TK3,,london_TK3,Thurrock - Stanford-le-Hope,GB,51.518162,0.439548,roadside_kerbside,False,35518.46,35.51846,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HK6,,london_HK6,Hackney - Old Street,GB,51.526454,-0.08491,roadside_kerbside,True,-8804.24,-8.80424,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CT3,,london_CT3,City of London - The Aldgate School,GB,51.513847,-0.077766,urban_background,True,-7832.65,-7.83265,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CT4,,london_CT4,City of London - Beech Street,GB,51.520225,-0.096106,roadside_kerbside,True,-7796.71,-7.79671,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,KX4,,london_KX4,Camden - Coopers Lane,GB,51.533238,-0.129594,industrial,True,-7698.7,-7.6987,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TH2,,london_TH2,Tower Hamlets - Mile End Road,GB,51.522546,-0.042082,roadside_kerbside,True,-7675.95,-7.67595,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CD9,,london_CD9,Camden - Euston Road,GB,51.527975,-0.128774,roadside_kerbside,True,-7671.76,-7.67176,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CT8,,london_CT8,City of London - Upper Thames Street,GB,51.509544,-0.087357,roadside_kerbside,True,-7218.9,-7.2189,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BL0,,london_BL0,Camden - Bloomsbury,GB,51.522287,-0.125848,urban_background,True,-7120.33,-7.12033,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CT6,,london_CT6,City of London - Walbrook Wharf,GB,51.510499,-0.091634,roadside_kerbside,True,-7105.43,-7.10543,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CT2,,london_CT2,City of London - Farringdon Street,GB,51.514525,-0.104516,roadside_kerbside,True,-6949.26,-6.94926,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,MY1,,london_MY1,Westminster - Marylebone Road,GB,51.52254,-0.15459,roadside_kerbside,True,-6817.64,-6.81764,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,MY7,,london_MY7,Westminster - Marylebone Road FDMS,GB,51.52254,-0.15459,roadside_kerbside,True,-6817.64,-6.81764,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,MR8,,london_MR8,Marylebone Road - BAM,GB,51.522509,-0.154622,roadside_kerbside,True,-6814.18,-6.81418,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,IM1,,london_IM1,Camden - Holborn (Bee Midtown),GB,51.517368,-0.120195,roadside_kerbside,True,-6738.92,-6.73892,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TH5,,london_TH5,Tower Hamlets - Victoria Park,GB,51.539933,-0.033174,urban_background,True,-6654.01,-6.65401,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,SK8,,london_SK8,Southwark - Tower Bridge Road,GB,51.501391,-0.078203,roadside_kerbside,True,-6449.87,-6.44987,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,NB1,,london_NB1,Westminster - Strand (Northbank BID),GB,51.51197,-0.116713,roadside_kerbside,True,-6290.4,-6.2904,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WMB,,london_WMB,Westminster - Oxford Street East,GB,51.516066,-0.135164,roadside_kerbside,True,-6278.5,-6.2785,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WMC,,london_WMC,Westminster - Cavendish Square,GB,51.516802,-0.145657,roadside_kerbside,True,-6226.0,-6.226,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,IS2,,london_IS2,Islington - Holloway Road,GB,51.555378,-0.116146,roadside_kerbside,True,-6184.31,-6.18431,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WM5,,london_WM5,Westminster - Covent Garden,GB,51.511977,-0.121627,urban_background,True,-6147.61,-6.14761,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,IS6,,london_IS6,Islington - Arsenal,GB,51.557895,-0.106989,urban_background,True,-6050.4,-6.0504,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,SKA,,london_SKA,Southwark - Lower Road,GB,51.49656,-0.05305,roadside_kerbside,True,-6015.64,-6.01564,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WM6,,london_WM6,Westminster - Oxford Street,GB,51.513929,-0.152793,roadside_kerbside,True,-5864.67,-5.86467,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GV2,,london_GV2,Westminster - Duke Street (Grosvenor),GB,51.513,-0.150913,roadside_kerbside,True,-5769.24,-5.76924,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CE1,,london_CE1,Regent Street facade (The Crown Estate),GB,51.511182,-0.139114,roadside_kerbside,True,-5687.01,-5.68701,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CE2,,london_CE2,Waterloo Place (The Crown Estate),GB,51.507582,-0.133068,roadside_kerbside,True,-5409.62,-5.40962,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,SK6,,london_SK6,Southwark - Elephant and Castle,GB,51.493156,-0.101527,urban_background,True,-5228.27,-5.22827,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TH4,,london_TH4,Tower Hamlets - Blackwall,GB,51.515046,-0.008418,roadside_kerbside,True,-5195.33,-5.19533,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TH6,,london_TH6,Tower Hamlets - Millwall Park,GB,51.489134,-0.012977,urban_background,True,-4806.68,-4.80668,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,NM2,,london_NM2,Newham - Cam Road,GB,51.537598,-0.002138,roadside_kerbside,True,-4762.94,-4.76294,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CD1,,london_CD1,Camden - Swiss Cottage,GB,51.544219,-0.175284,roadside_kerbside,True,-4627.28,-4.62728,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,KF1,,london_KF1,Kensington and Chelsea - North Ken FIDAS,GB,51.521047,-0.213492,urban_background,True,-4556.27,-4.55627,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,KC1,,london_KC1,Kensington and Chelsea - North Ken,GB,51.521047,-0.213492,urban_background,True,-4556.26,-4.55626,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,SK5,,london_SK5,Southwark - A2 Old Kent Road,GB,51.480499,-0.059553,roadside_kerbside,True,-4180.94,-4.18094,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,SK9,,london_SK9,Southwark - A2 Old Kent Road FIDAS,GB,51.480499,-0.059553,roadside_kerbside,True,-4180.94,-4.18094,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WM0,,london_WM0,Westminster - Horseferry Road,GB,51.494681,-0.131938,urban_background,True,-4099.05,-4.09905,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GN5,,london_GN5,Greenwich - Trafalgar Road (Hoskins St),GB,51.483907,0.000407,roadside_kerbside,True,-3989.16,-3.98916,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TL4,,london_TL4,Greenwich - Tunnel Avenue,GB,51.495057,0.004107,roadside_kerbside,True,-3939.56,-3.93956,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,LW5,,london_LW5,Lewisham - Deptford,GB,51.479531,-0.025261,urban_background,True,-3755.93,-3.75593,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,NM3,,london_NM3,Newham - Wren Close,GB,51.514727,0.014554,urban_background,True,-3729.23,-3.72923,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GV1,,london_GV1,Westminster - Ebury Street (Grosvenor),GB,51.493492,-0.149906,roadside_kerbside,True,-3616.63,-3.61663,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WMA,,london_WMA,Westminster - Buckingham Palace Road,GB,51.493233,-0.147392,roadside_kerbside,True,-3615.58,-3.61558,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,LW2,,london_LW2,Lewisham - New Cross,GB,51.474954,-0.039641,roadside_kerbside,True,-3526.52,-3.52652,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WMD,,london_WMD,Westminster - Elizabeth Bridge,GB,51.492248,-0.147115,roadside_kerbside,True,-3511.57,-3.51157,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,LB5,,london_LB5,Lambeth - Bondway Interchange,GB,51.485487,-0.124545,urban_background,True,-3505.04,-3.50504,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,SKB,,london_SKB,Southwark - Vicarage Grove,GB,51.47358,-0.087782,roadside_kerbside,True,-3495.17,-3.49517,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GN6,,london_GN6,Greenwich - John Harrison Way,GB,51.493775,0.01078,roadside_kerbside,True,-3477.76,-3.47776,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BT8,,london_BT8,Brent - ARK Franklin Primary Academy,GB,51.532405,-0.217719,roadside_kerbside,True,-3430.51,-3.43051,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TL5,,london_TL5,Newham - Hoola Tower,GB,51.508198,0.015002,roadside_kerbside,True,-3408.12,-3.40812,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HG4,,london_HG4,Haringey  - Priory Park South,GB,51.583977,-0.1254,urban_background,True,-3047.34,-3.04734,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GR7,,london_GR7,Greenwich - Blackheath,GB,51.472504,-0.012381,roadside_kerbside,True,-2970.91,-2.97091,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GR8,,london_GR8,Greenwich - Woolwich Flyover,GB,51.486884,0.017901,roadside_kerbside,True,-2935.86,-2.93586,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TL6,,london_TL6,Newham - Britannia Gate,GB,51.503858,0.020574,roadside_kerbside,True,-2908.18,-2.90818,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WAA,,london_WAA,Wandsworth - Battersea,GB,51.47944,-0.141787,roadside_kerbside,True,-2275.27,-2.27527,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,LB4,,london_LB4,Lambeth - Brixton Road,GB,51.464114,-0.114581,roadside_kerbside,True,-2154.94,-2.15494,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,LW4,,london_LW4,Lewisham - Loampit Vale,GB,51.464691,-0.016068,roadside_kerbside,True,-2079.11,-2.07911,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EI3,,london_EI3,Ealing - Acton Vale,GB,51.503853,-0.254668,urban_background,True,-2048.82,-2.04882,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EI1,,london_EI1,Ealing - Western Avenue,GB,51.523608,-0.265503,roadside_kerbside,True,-1811.67,-1.81167,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EA8,,london_EA8,Ealing - Horn Lane,GB,51.518948,-0.265617,industrial,True,-1792.05,-1.79205,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EI8,,london_EI8,Ealing - Horn Lane TEOM,GB,51.518916,-0.265652,industrial,True,-1789.55,-1.78955,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,RI1,,london_RI1,Richmond Upon Thames - Castelnau,GB,51.480189,-0.237335,roadside_kerbside,True,-1718.6,-1.7186,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HG1,,london_HG1,Haringey - Haringey Town Hall,GB,51.599302,-0.068218,roadside_kerbside,True,-1706.86,-1.70686,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BT6,,london_BT6,Brent - John Keble Primary School,GB,51.537799,-0.247793,roadside_kerbside,True,-1609.91,-1.60991,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,RI2,,london_RI2,Richmond Upon Thames - Barnes Wetlands,GB,51.476168,-0.230427,urban_background,True,-1352.71,-1.35271,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HP1,,london_HP1,Lewisham - Honor Oak Park,GB,51.449673,-0.037415,urban_background,True,-808.45,-0.80845,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,RB4,,london_RB4,Redbridge - Gardner Close,GB,51.57661,0.030858,roadside_kerbside,True,-801.23,-0.80123,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WA9,,london_WA9,Wandsworth - Putney,GB,51.465033,-0.215825,urban_background,True,-471.38,-0.47138,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BT5,,london_BT5,Brent - Neasden Lane,GB,51.552656,-0.248774,urban_background,True,-362.99,-0.36299,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WA8,,london_WA8,Wandsworth - Putney High Street Facade,GB,51.463721,-0.21589,roadside_kerbside,True,-333.97,-0.33397,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WAC,,london_WAC,Lavender Hill,GB,51.46369,-0.166713,roadside_kerbside,True,-322.8,-0.3228,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WA7,,london_WA7,Wandsworth - Putney High Street,GB,51.463429,-0.215871,roadside_kerbside,True,-304.29,-0.30429,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EA6,,london_EA6,Ealing - Hanger Lane Gyratory,GB,51.53085,-0.292488,roadside_kerbside,True,-40.7,-0.0407,inside,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WA2,,london_WA2,Wandsworth - Wandsworth Town Hall,GB,51.456962,-0.191074,urban_background,True,-37.79,-0.03779,inside,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GR9,,london_GR9,Greenwich - Westhorne Avenue,GB,51.456357,0.040725,roadside_kerbside,True,-33.45,-0.03345,inside,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,LW1,,london_LW1,Lewisham - Catford,GB,51.445468,-0.020266,urban_background,True,-28.02,-0.02802,inside,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EN5,,london_EN5,Enfield - Bowes Primary School,GB,51.613865,-0.125338,roadside_kerbside,True,-15.44,-0.01544,inside,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BT4,,london_BT4,Brent - Ikea,GB,51.552476,-0.258089,roadside_kerbside,False,20.81,0.02081,0_2km,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EN4,,london_EN4,Enfield - Derby Road,GB,51.614864,-0.050766,roadside_kerbside,False,237.1,0.2371,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GN0,,london_GN0,Greenwich - A206 Burrage Grove,GB,51.490532,0.074003,roadside_kerbside,False,817.47,0.81747,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GR4,,london_GR4,Greenwich - Eltham,GB,51.45258,0.070766,urban_background,False,1764.97,1.76497,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,RB7,,london_RB7,Redbridge - Ley Street,GB,51.569484,0.082907,urban_background,False,1902.01,1.90201,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,LB6,,london_LB6,Lambeth - Streatham Green,GB,51.428213,-0.131869,urban_background,False,1916.09,1.91609,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GN3,,london_GN3,Greenwich - Plumstead High Street,GB,51.486957,0.095111,roadside_kerbside,False,2210.77,2.21077,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GB0,,london_GB0,Greenwich - Falconwood FDMS,GB,51.4563,0.085606,roadside_kerbside,False,2568.28,2.56828,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GB6,,london_GB6,Greenwich - Falconwood,GB,51.4563,0.085606,roadside_kerbside,False,2568.28,2.56828,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,GN4,,london_GN4,Greenwich - Fiveways Sidcup Rd A20,GB,51.434663,0.064222,roadside_kerbside,False,2802.17,2.80217,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,WAB,,london_WAB,Wandsworth - Tooting High Street,GB,51.429331,-0.166524,roadside_kerbside,False,2944.47,2.94447,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,KT6,,london_KT6,Kingston Upon Thames - Kingston Vale,GB,51.435501,-0.25703,roadside_kerbside,False,3302.02,3.30202,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EN1,,london_EN1,Enfield - Bush Hill Park,GB,51.645037,-0.06618,urban_background,False,3357.5,3.3575,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CR5,,london_CR5,Croydon - Norbury,GB,51.411349,-0.12311,roadside_kerbside,False,3382.11,3.38211,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CR8,,london_CR8,Croydon - Norbury Manor,GB,51.410015,-0.12752,urban_background,False,3603.29,3.60329,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BG2,,london_BG2,Barking and Dagenham - Scrattons Farm,GB,51.529389,0.132857,urban_background,False,4148.46,4.14846,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ME2,,london_ME2,Merton - Merton Road,GB,51.416138,-0.192231,roadside_kerbside,False,4503.67,4.50367,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BY7,,london_BY7,Bromley - Harwood Avenue,GB,51.405546,0.018882,roadside_kerbside,False,4508.0,4.508,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,RHG,,london_RHG,Richmond Upon Thames - Chertsey Road,GB,51.453142,-0.341218,roadside_kerbside,False,4652.32,4.65232,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BQ7,,london_BQ7,Bexley - Belvedere West,GB,51.494649,0.137279,urban_background,False,4687.25,4.68725,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BQ8,,london_BQ8,Bexley - Belvedere West FDMS,GB,51.494649,0.137279,urban_background,False,4687.26,4.68726,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,KT5,,london_KT5,Kingston Upon Thames - Cromwell Road,GB,51.412308,-0.296585,roadside_kerbside,False,5949.7,5.9497,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ST5,,london_ST5,Sutton - Beddington Lane north,GB,51.389287,-0.141662,urban_background,False,6097.79,6.09779,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ME9,,london_ME9,Merton - Morden Civic Centre 2,GB,51.40162,-0.195892,roadside_kerbside,False,6124.77,6.12477,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BX2,,london_BX2,Bexley - Belvedere,GB,51.49061,0.158914,urban_background,False,6246.98,6.24698,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BX0,,london_BX0,Bexley - Belvedere FDMS,GB,51.49061,0.158914,urban_background,False,6247.01,6.24701,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,EN7,,london_EN7,Enfield - Prince of Wales School,GB,51.668643,-0.022007,urban_background,False,6271.41,6.27141,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TD5,,london_TD5,London Teddington Bushy Park,GB,51.425256,-0.345608,urban_background,False,6467.66,6.46766,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ST8,,london_ST8,Sutton - Beddington Lane,GB,51.383565,-0.136418,industrial,False,6606.04,6.60604,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HR1,,london_HR1,Harrow - Stanmore,GB,51.617327,-0.298775,urban_background,False,6690.21,6.69021,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CR9,,london_CR9,Croydon - Park Lane,GB,51.373953,-0.096764,roadside_kerbside,False,7265.38,7.26538,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BG1,,london_BG1,Barking and Dagenham - Rush Green,GB,51.563752,0.177891,urban_background,False,7771.82,7.77182,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ST9,,london_ST9,Sutton - Beddington Village,GB,51.371201,-0.131949,roadside_kerbside,False,7872.44,7.87244,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HR2,,london_HR2,Harrow - Pinner Road,GB,51.588417,-0.362989,roadside_kerbside,False,7889.77,7.88977,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HV3,,london_HV3,Havering - Romford,GB,51.572976,0.179079,roadside_kerbside,False,8078.24,8.07824,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,CR7,,london_CR7,Croydon - Purley Way A23,GB,51.362231,-0.117605,roadside_kerbside,False,8654.95,8.65495,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BQ9,,london_BQ9,Bexley - Slade Green Fidas,GB,51.465983,0.184877,urban_background,False,8746.05,8.74605,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BX1,,london_BX1,Bexley - Slade Green,GB,51.465983,0.184877,urban_background,False,8746.05,8.74605,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,BX9,,london_BX9,Bexley - Slade Green FDMS,GB,51.465983,0.184877,urban_background,False,8746.05,8.74605,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ST6,,london_ST6,Sutton - Worcester Park,GB,51.377923,-0.240414,roadside_kerbside,False,9114.46,9.11446,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HV1,,london_HV1,Havering - Rainham,GB,51.520787,0.205461,roadside_kerbside,False,9176.67,9.17667,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,KT4,,london_KT4,Kingston Upon Thames - Tolworth Broadway,GB,51.379312,-0.281259,roadside_kerbside,False,9462.61,9.46261,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ST4,,london_ST4,Sutton - Wallington,GB,51.35866,-0.149724,roadside_kerbside,False,9521.11,9.52111,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,LH0,,london_LH0,Hillingdon - Harlington,GB,51.48878,-0.441627,urban_background,False,10635.92,10.63592,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ZR2,,london_ZR2,Dartford Roadside 2 - Town Centre,GB,51.44267,0.216186,roadside_kerbside,False,11615.45,11.61545,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,HI0,,london_HI0,Hillingdon - Keats Way,GB,51.496309,-0.460826,urban_background,False,11824.99,11.82499,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TK8,,london_TK8,Thurrock - London Road (Purfleet),GB,51.478697,0.255133,roadside_kerbside,False,13060.26,13.06026,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ZR4,,london_ZR4,Dartford - St Clements 2,GB,51.448824,0.279379,roadside_kerbside,False,15577.96,15.57796,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ZR3,,london_ZR3,Dartford Roadside 3 - Bean Interchange,GB,51.431545,0.280461,roadside_kerbside,False,16227.61,16.22761,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,RG7,,london_RG7,Reigate and Banstead - A23 Hooley,GB,51.292471,-0.154121,roadside_kerbside,False,16757.96,16.75796,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TK1,,london_TK1,Thurrock - London Road (Grays),GB,51.477076,0.317938,urban_background,False,17386.09,17.38609,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TK9,,london_TK9,Thurrock - Dock Road Tilbury,GB,51.463807,0.352142,roadside_kerbside,False,19997.21,19.99721,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ZV2,,london_ZV2,Sevenoaks - Bat and Ball,GB,51.288768,0.193421,roadside_kerbside,False,21249.38,21.24938,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,ZV1,,london_ZV1,Sevenoaks - Greatness Park,GB,51.289391,0.201437,urban_background,False,21490.85,21.49085,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,MW2,,london_MW2,Windsor and Maidenhead - Clarence Road,GB,51.480179,-0.623808,roadside_kerbside,False,23278.29,23.27829,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,RG8,,london_RG8,Reigate and Banstead - Earlswood Depot,GB,51.221102,-0.172887,industrial,False,24792.98,24.79298,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave2_inner,TK3,,london_TK3,Thurrock - Stanford-le-Hope,GB,51.518162,0.439548,roadside_kerbside,False,25422.06,25.42206,gt_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WM6,,london_WM6,Westminster - Oxford Street,GB,51.513929,-0.152793,roadside_kerbside,True,-14463.51,-14.46351,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GV2,,london_GV2,Westminster - Duke Street (Grosvenor),GB,51.513,-0.150913,roadside_kerbside,True,-14427.19,-14.42719,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,MR8,,london_MR8,Marylebone Road - BAM,GB,51.522509,-0.154622,roadside_kerbside,True,-13990.05,-13.99005,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,MY1,,london_MY1,Westminster - Marylebone Road,GB,51.52254,-0.15459,roadside_kerbside,True,-13986.52,-13.98652,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,MY7,,london_MY7,Westminster - Marylebone Road FDMS,GB,51.52254,-0.15459,roadside_kerbside,True,-13986.52,-13.98652,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WM0,,london_WM0,Westminster - Horseferry Road,GB,51.494681,-0.131938,urban_background,True,-13944.85,-13.94485,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CE1,,london_CE1,Regent Street facade (The Crown Estate),GB,51.511182,-0.139114,roadside_kerbside,True,-13938.12,-13.93812,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CE2,,london_CE2,Waterloo Place (The Crown Estate),GB,51.507582,-0.133068,roadside_kerbside,True,-13907.22,-13.90722,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WMC,,london_WMC,Westminster - Cavendish Square,GB,51.516802,-0.145657,roadside_kerbside,True,-13877.31,-13.87731,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,SKB,,london_SKB,Southwark - Vicarage Grove,GB,51.47358,-0.087782,roadside_kerbside,True,-13759.6,-13.7596,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,SK6,,london_SK6,Southwark - Elephant and Castle,GB,51.493156,-0.101527,urban_background,True,-13586.4,-13.5864,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,LB5,,london_LB5,Lambeth - Bondway Interchange,GB,51.485487,-0.124545,urban_background,True,-13481.65,-13.48165,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WMB,,london_WMB,Westminster - Oxford Street East,GB,51.516066,-0.135164,roadside_kerbside,True,-13372.3,-13.3723,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WMA,,london_WMA,Westminster - Buckingham Palace Road,GB,51.493233,-0.147392,roadside_kerbside,True,-13188.25,-13.18825,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GV1,,london_GV1,Westminster - Ebury Street (Grosvenor),GB,51.493492,-0.149906,roadside_kerbside,True,-13115.52,-13.11552,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WMD,,london_WMD,Westminster - Elizabeth Bridge,GB,51.492248,-0.147115,roadside_kerbside,True,-13108.43,-13.10843,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WM5,,london_WM5,Westminster - Covent Garden,GB,51.511977,-0.121627,urban_background,True,-12999.66,-12.99966,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,NB1,,london_NB1,Westminster - Strand (Northbank BID),GB,51.51197,-0.116713,roadside_kerbside,True,-12762.95,-12.76295,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,SK5,,london_SK5,Southwark - A2 Old Kent Road,GB,51.480499,-0.059553,roadside_kerbside,True,-12749.17,-12.74917,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,SK9,,london_SK9,Southwark - A2 Old Kent Road FIDAS,GB,51.480499,-0.059553,roadside_kerbside,True,-12749.17,-12.74917,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,LW2,,london_LW2,Lewisham - New Cross,GB,51.474954,-0.039641,roadside_kerbside,True,-12573.84,-12.57384,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,IM1,,london_IM1,Camden - Holborn (Bee Midtown),GB,51.517368,-0.120195,roadside_kerbside,True,-12507.92,-12.50792,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,KF1,,london_KF1,Kensington and Chelsea - North Ken FIDAS,GB,51.521047,-0.213492,urban_background,True,-12433.98,-12.43398,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,KC1,,london_KC1,Kensington and Chelsea - North Ken,GB,51.521047,-0.213492,urban_background,True,-12433.96,-12.43396,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BL0,,london_BL0,Camden - Bloomsbury,GB,51.522287,-0.125848,urban_background,True,-12430.47,-12.43047,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,LB4,,london_LB4,Lambeth - Brixton Road,GB,51.464114,-0.114581,roadside_kerbside,True,-12343.9,-12.3439,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WAA,,london_WAA,Wandsworth - Battersea,GB,51.47944,-0.141787,roadside_kerbside,True,-12191.18,-12.19118,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CD9,,london_CD9,Camden - Euston Road,GB,51.527975,-0.128774,roadside_kerbside,True,-12187.11,-12.18711,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CT2,,london_CT2,City of London - Farringdon Street,GB,51.514525,-0.104516,roadside_kerbside,True,-11981.03,-11.98103,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,KX4,,london_KX4,Camden - Coopers Lane,GB,51.533238,-0.129594,industrial,True,-11883.38,-11.88338,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,SK8,,london_SK8,Southwark - Tower Bridge Road,GB,51.501391,-0.078203,roadside_kerbside,True,-11781.17,-11.78117,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CT6,,london_CT6,City of London - Walbrook Wharf,GB,51.510499,-0.091634,roadside_kerbside,True,-11763.01,-11.76301,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,LW5,,london_LW5,Lewisham - Deptford,GB,51.479531,-0.025261,urban_background,True,-11678.57,-11.67857,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CT8,,london_CT8,City of London - Upper Thames Street,GB,51.509544,-0.087357,roadside_kerbside,True,-11648.92,-11.64892,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CD1,,london_CD1,Camden - Swiss Cottage,GB,51.544219,-0.175284,roadside_kerbside,True,-11183.65,-11.18365,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BT8,,london_BT8,Brent - ARK Franklin Primary Academy,GB,51.532405,-0.217719,roadside_kerbside,True,-11139.07,-11.13907,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CT4,,london_CT4,City of London - Beech Street,GB,51.520225,-0.096106,roadside_kerbside,True,-11119.41,-11.11941,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,SKA,,london_SKA,Southwark - Lower Road,GB,51.49656,-0.05305,roadside_kerbside,True,-11031.38,-11.03138,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GR7,,london_GR7,Greenwich - Blackheath,GB,51.472504,-0.012381,roadside_kerbside,True,-10879.1,-10.8791,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CT3,,london_CT3,City of London - The Aldgate School,GB,51.513847,-0.077766,urban_background,True,-10830.52,-10.83052,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EI3,,london_EI3,Ealing - Acton Vale,GB,51.503853,-0.254668,urban_background,True,-10821.59,-10.82159,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HP1,,london_HP1,Lewisham - Honor Oak Park,GB,51.449673,-0.037415,urban_background,True,-10644.75,-10.64475,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GN5,,london_GN5,Greenwich - Trafalgar Road (Hoskins St),GB,51.483907,0.000407,roadside_kerbside,True,-10594.86,-10.59486,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,LW4,,london_LW4,Lewisham - Loampit Vale,GB,51.464691,-0.016068,roadside_kerbside,True,-10593.37,-10.59337,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EI1,,london_EI1,Ealing - Western Avenue,GB,51.523608,-0.265503,roadside_kerbside,True,-10573.82,-10.57382,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EA8,,london_EA8,Ealing - Horn Lane,GB,51.518948,-0.265617,industrial,True,-10409.59,-10.40959,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EI8,,london_EI8,Ealing - Horn Lane TEOM,GB,51.518916,-0.265652,industrial,True,-10406.26,-10.40626,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TH6,,london_TH6,Tower Hamlets - Millwall Park,GB,51.489134,-0.012977,urban_background,True,-10358.8,-10.3588,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HK6,,london_HK6,Hackney - Old Street,GB,51.526454,-0.08491,roadside_kerbside,True,-10086.47,-10.08647,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GR8,,london_GR8,Greenwich - Woolwich Flyover,GB,51.486884,0.017901,roadside_kerbside,True,-9986.01,-9.98601,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,LW1,,london_LW1,Lewisham - Catford,GB,51.445468,-0.020266,urban_background,True,-9887.11,-9.88711,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BT6,,london_BT6,Brent - John Keble Primary School,GB,51.537799,-0.247793,roadside_kerbside,True,-9817.14,-9.81714,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,IS2,,london_IS2,Islington - Holloway Road,GB,51.555378,-0.116146,roadside_kerbside,True,-9805.94,-9.80594,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WAC,,london_WAC,Lavender Hill,GB,51.46369,-0.166713,roadside_kerbside,True,-9740.15,-9.74015,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,RI1,,london_RI1,Richmond Upon Thames - Castelnau,GB,51.480189,-0.237335,roadside_kerbside,True,-9549.03,-9.54903,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HG4,,london_HG4,Haringey  - Priory Park South,GB,51.583977,-0.1254,urban_background,True,-9461.18,-9.46118,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GN6,,london_GN6,Greenwich - John Harrison Way,GB,51.493775,0.01078,roadside_kerbside,True,-9344.02,-9.34402,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TL4,,london_TL4,Greenwich - Tunnel Avenue,GB,51.495057,0.004107,roadside_kerbside,True,-9333.63,-9.33363,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,LB6,,london_LB6,Lambeth - Streatham Green,GB,51.428213,-0.131869,urban_background,True,-9212.45,-9.21245,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,RI2,,london_RI2,Richmond Upon Thames - Barnes Wetlands,GB,51.476168,-0.230427,urban_background,True,-9177.9,-9.1779,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EA6,,london_EA6,Ealing - Hanger Lane Gyratory,GB,51.53085,-0.292488,roadside_kerbside,True,-9167.28,-9.16728,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,IS6,,london_IS6,Islington - Arsenal,GB,51.557895,-0.106989,urban_background,True,-9113.01,-9.11301,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TH2,,london_TH2,Tower Hamlets - Mile End Road,GB,51.522546,-0.042082,roadside_kerbside,True,-8343.88,-8.34388,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BT5,,london_BT5,Brent - Neasden Lane,GB,51.552656,-0.248774,urban_background,True,-8240.6,-8.2406,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WA9,,london_WA9,Wandsworth - Putney,GB,51.465033,-0.215825,urban_background,True,-8227.37,-8.22737,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WA2,,london_WA2,Wandsworth - Wandsworth Town Hall,GB,51.456962,-0.191074,urban_background,True,-8150.77,-8.15077,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CR5,,london_CR5,Croydon - Norbury,GB,51.411349,-0.12311,roadside_kerbside,True,-8130.4,-8.1304,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TL6,,london_TL6,Newham - Britannia Gate,GB,51.503858,0.020574,roadside_kerbside,True,-8097.38,-8.09738,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WA8,,london_WA8,Wandsworth - Putney High Street Facade,GB,51.463721,-0.21589,roadside_kerbside,True,-8087.61,-8.08761,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WA7,,london_WA7,Wandsworth - Putney High Street,GB,51.463429,-0.215871,roadside_kerbside,True,-8057.34,-8.05734,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BT4,,london_BT4,Brent - Ikea,GB,51.552476,-0.258089,roadside_kerbside,True,-8044.04,-8.04404,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CR8,,london_CR8,Croydon - Norbury Manor,GB,51.410015,-0.12752,urban_background,True,-8003.38,-8.00338,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TL5,,london_TL5,Newham - Hoola Tower,GB,51.508198,0.015002,roadside_kerbside,True,-7717.92,-7.71792,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TH4,,london_TH4,Tower Hamlets - Blackwall,GB,51.515046,-0.008418,roadside_kerbside,True,-7617.91,-7.61791,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GN0,,london_GN0,Greenwich - A206 Burrage Grove,GB,51.490532,0.074003,roadside_kerbside,True,-7351.84,-7.35184,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,WAB,,london_WAB,Wandsworth - Tooting High Street,GB,51.429331,-0.166524,roadside_kerbside,True,-7149.14,-7.14914,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,NM3,,london_NM3,Newham - Wren Close,GB,51.514727,0.014554,urban_background,True,-7028.86,-7.02886,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GR9,,london_GR9,Greenwich - Westhorne Avenue,GB,51.456357,0.040725,roadside_kerbside,True,-6898.34,-6.89834,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EN5,,london_EN5,Enfield - Bowes Primary School,GB,51.613865,-0.125338,roadside_kerbside,True,-6858.4,-6.8584,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TH5,,london_TH5,Tower Hamlets - Victoria Park,GB,51.539933,-0.033174,urban_background,True,-6603.34,-6.60334,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BY7,,london_BY7,Bromley - Harwood Avenue,GB,51.405546,0.018882,roadside_kerbside,True,-6540.37,-6.54037,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GN3,,london_GN3,Greenwich - Plumstead High Street,GB,51.486957,0.095111,roadside_kerbside,True,-6023.23,-6.02323,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ST5,,london_ST5,Sutton - Beddington Lane north,GB,51.389287,-0.141662,urban_background,True,-5913.43,-5.91343,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BG1,,london_BG1,Barking and Dagenham - Rush Green,GB,51.563752,0.177891,urban_background,True,-5469.26,-5.46926,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HG1,,london_HG1,Haringey - Haringey Town Hall,GB,51.599302,-0.068218,roadside_kerbside,True,-5424.85,-5.42485,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,NM2,,london_NM2,Newham - Cam Road,GB,51.537598,-0.002138,roadside_kerbside,True,-5259.23,-5.25923,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GR4,,london_GR4,Greenwich - Eltham,GB,51.45258,0.070766,urban_background,True,-5225.38,-5.22538,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ST8,,london_ST8,Sutton - Beddington Lane,GB,51.383565,-0.136418,industrial,True,-5201.83,-5.20183,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ME2,,london_ME2,Merton - Merton Road,GB,51.416138,-0.192231,roadside_kerbside,True,-4860.71,-4.86071,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GB0,,london_GB0,Greenwich - Falconwood FDMS,GB,51.4563,0.085606,roadside_kerbside,True,-4811.71,-4.81171,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GB6,,london_GB6,Greenwich - Falconwood,GB,51.4563,0.085606,roadside_kerbside,True,-4811.71,-4.81171,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,RHG,,london_RHG,Richmond Upon Thames - Chertsey Road,GB,51.453142,-0.341218,roadside_kerbside,True,-4679.49,-4.67949,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HV3,,london_HV3,Havering - Romford,GB,51.572976,0.179079,roadside_kerbside,True,-4567.09,-4.56709,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,KT6,,london_KT6,Kingston Upon Thames - Kingston Vale,GB,51.435501,-0.25703,roadside_kerbside,True,-4514.84,-4.51484,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CR9,,london_CR9,Croydon - Park Lane,GB,51.373953,-0.096764,roadside_kerbside,True,-4126.28,-4.12628,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,GN4,,london_GN4,Greenwich - Fiveways Sidcup Rd A20,GB,51.434663,0.064222,roadside_kerbside,True,-4095.98,-4.09598,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BG2,,london_BG2,Barking and Dagenham - Scrattons Farm,GB,51.529389,0.132857,urban_background,True,-4039.29,-4.03929,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ME9,,london_ME9,Merton - Morden Civic Centre 2,GB,51.40162,-0.195892,roadside_kerbside,True,-3975.41,-3.97541,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ST9,,london_ST9,Sutton - Beddington Village,GB,51.371201,-0.131949,roadside_kerbside,True,-3792.93,-3.79293,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EN1,,london_EN1,Enfield - Bush Hill Park,GB,51.645037,-0.06618,urban_background,True,-3732.3,-3.7323,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BQ8,,london_BQ8,Bexley - Belvedere West FDMS,GB,51.494649,0.137279,urban_background,True,-3721.91,-3.72191,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BQ7,,london_BQ7,Bexley - Belvedere West,GB,51.494649,0.137279,urban_background,True,-3721.9,-3.7219,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EN4,,london_EN4,Enfield - Derby Road,GB,51.614864,-0.050766,roadside_kerbside,True,-3512.49,-3.51249,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HR2,,london_HR2,Harrow - Pinner Road,GB,51.588417,-0.362989,roadside_kerbside,True,-3173.01,-3.17301,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ST4,,london_ST4,Sutton - Wallington,GB,51.35866,-0.149724,roadside_kerbside,True,-2925.82,-2.92582,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BX2,,london_BX2,Bexley - Belvedere,GB,51.49061,0.158914,urban_background,True,-2883.36,-2.88336,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BX0,,london_BX0,Bexley - Belvedere FDMS,GB,51.49061,0.158914,urban_background,True,-2883.32,-2.88332,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,RB7,,london_RB7,Redbridge - Ley Street,GB,51.569484,0.082907,urban_background,True,-2663.49,-2.66349,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,CR7,,london_CR7,Croydon - Purley Way A23,GB,51.362231,-0.117605,roadside_kerbside,True,-2656.87,-2.65687,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,KT5,,london_KT5,Kingston Upon Thames - Cromwell Road,GB,51.412308,-0.296585,roadside_kerbside,True,-2354.38,-2.35438,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TD5,,london_TD5,London Teddington Bushy Park,GB,51.425256,-0.345608,urban_background,True,-1666.33,-1.66633,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BQ9,,london_BQ9,Bexley - Slade Green Fidas,GB,51.465983,0.184877,urban_background,True,-1296.93,-1.29693,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BX9,,london_BX9,Bexley - Slade Green FDMS,GB,51.465983,0.184877,urban_background,True,-1296.93,-1.29693,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,BX1,,london_BX1,Bexley - Slade Green,GB,51.465983,0.184877,urban_background,True,-1296.91,-1.29691,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HV1,,london_HV1,Havering - Rainham,GB,51.520787,0.205461,roadside_kerbside,True,-1266.95,-1.26695,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,RB4,,london_RB4,Redbridge - Gardner Close,GB,51.57661,0.030858,roadside_kerbside,True,-790.92,-0.79092,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,EN7,,london_EN7,Enfield - Prince of Wales School,GB,51.668643,-0.022007,urban_background,True,-753.15,-0.75315,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,LH0,,london_LH0,Hillingdon - Harlington,GB,51.48878,-0.441627,urban_background,True,-630.48,-0.63048,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HR1,,london_HR1,Harrow - Stanmore,GB,51.617327,-0.298775,urban_background,True,-621.14,-0.62114,inside,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,HI0,,london_HI0,Hillingdon - Keats Way,GB,51.496309,-0.460826,urban_background,True,-35.18,-0.03518,inside,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,KT4,,london_KT4,Kingston Upon Thames - Tolworth Broadway,GB,51.379312,-0.281259,roadside_kerbside,True,-3.92,-0.00392,inside,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ST6,,london_ST6,Sutton - Worcester Park,GB,51.377923,-0.240414,roadside_kerbside,False,14.77,0.01477,0_2km,True,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ZR2,,london_ZR2,Dartford Roadside 2 - Town Centre,GB,51.44267,0.216186,roadside_kerbside,False,1562.99,1.56299,0_2km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TK8,,london_TK8,Thurrock - London Road (Purfleet),GB,51.478697,0.255133,roadside_kerbside,False,2221.08,2.22108,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,RG7,,london_RG7,Reigate and Banstead - A23 Hooley,GB,51.292471,-0.154121,roadside_kerbside,False,2299.27,2.29927,2_4km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ZR4,,london_ZR4,Dartford - St Clements 2,GB,51.448824,0.279379,roadside_kerbside,False,5016.92,5.01692,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ZR3,,london_ZR3,Dartford Roadside 3 - Bean Interchange,GB,51.431545,0.280461,roadside_kerbside,False,5929.53,5.92953,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TK1,,london_TK1,Thurrock - London Road (Grays),GB,51.477076,0.317938,urban_background,False,6573.57,6.57357,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ZV2,,london_ZV2,Sevenoaks - Bat and Ball,GB,51.288768,0.193421,roadside_kerbside,False,7414.34,7.41434,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,ZV1,,london_ZV1,Sevenoaks - Greatness Park,GB,51.289391,0.201437,urban_background,False,7838.48,7.83848,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,MW2,,london_MW2,Windsor and Maidenhead - Clarence Road,GB,51.480179,-0.623808,roadside_kerbside,False,8591.81,8.59181,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TK9,,london_TK9,Thurrock - Dock Road Tilbury,GB,51.463807,0.352142,roadside_kerbside,False,8807.36,8.80736,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,RG8,,london_RG8,Reigate and Banstead - Earlswood Depot,GB,51.221102,-0.172887,industrial,False,9484.18,9.48418,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+london_wave3_outer,TK3,,london_TK3,Thurrock - Stanford-le-Hope,GB,51.518162,0.439548,roadside_kerbside,False,10025.35,10.02535,4_15km,False,imperial_laqn_json_ogl2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04143,FR04143,paris_FR04143,PARIS Centre,FR,48.859,2.351,urban_background,True,-4498.81,-4.49881,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04055,FR04055,paris_FR04055,PARIS 1er Les Halles,FR,48.86212,2.344616,urban_background,True,-4358.93,-4.35893,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04071,FR04071,paris_FR04071,Rue Bonaparte,FR,48.856388,2.335278,roadside_kerbside,True,-4087.58,-4.08758,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04141,FR04141,paris_FR04141,Quai des Celestins,FR,48.85278,2.360556,roadside_kerbside,True,-3696.57,-3.69657,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04118,FR04118,paris_FR04118,Place de l'Opéra,FR,48.870274,2.3325,roadside_kerbside,True,-3386.92,-3.38692,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04131,FR04131,paris_FR04131,Boulevard Haussmann,FR,48.873333,2.330278,roadside_kerbside,True,-3011.01,-3.01101,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04060,FR04060,paris_FR04060,PARIS 7eme,FR,48.8572,2.2933,urban_background,True,-2570.5,-2.5705,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04031,FR04031,paris_FR04031,Av Champs Elysees,FR,48.86877,2.311231,roadside_kerbside,True,-2540.28,-2.54028,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04037,FR04037,paris_FR04037,PARIS 13eme,FR,48.82861,2.360278,urban_background,True,-1259.46,-1.25946,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04004,FR04004,paris_FR04004,PARIS 18eme,FR,48.891666,2.346667,urban_background,True,-1079.69,-1.07969,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04014,FR04014,paris_FR04014,PARIS 12eme,FR,48.837223,2.3939,urban_background,True,-1030.3,-1.0303,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04012,FR04012,paris_FR04012,Place Victor Basch,FR,48.827778,2.3275,roadside_kerbside,True,-889.46,-0.88946,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04329,FR04329,paris_FR04329,Bld peripherique Est,FR,48.838615,2.412781,roadside_kerbside,True,-64.86,-0.06486,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04123,FR04123,paris_FR04123,RN2-PANTIN,FR,48.90222,2.390833,roadside_kerbside,False,142.36,0.14236,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04017,FR04017,paris_FR04017,NEUILLY-SUR-SEINE,FR,48.88139,2.278056,urban_background,False,184.4,0.1844,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04018,FR04018,paris_FR04018,AUBERVILLIERS,FR,48.9039,2.3847,urban_background,False,195.27,0.19527,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04146,FR04146,paris_FR04146,IVRY-SUR-SEINE,FR,48.8175,2.395,urban_background,False,960.44,0.96044,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04150,FR04150,paris_FR04150,LA DEFENSE,FR,48.891388,2.240556,urban_background,False,1702.43,1.70243,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04058,FR04058,paris_FR04058,Auto A1 -Saint-Denis,FR,48.925278,2.356667,roadside_kerbside,False,2634.29,2.63429,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04002,FR04002,paris_FR04002,GENNEVILLIERS,FR,48.93032,2.29435,urban_background,False,3801.07,3.80107,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04101,FR04101,paris_FR04101,CHAMPIGNY-SUR-MARNE,FR,48.816387,2.5175,urban_background,False,3942.82,3.94282,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04059,FR04059,paris_FR04059,SAINT-DENIS,FR,48.93722,2.361667,urban_background,False,3950.46,3.95046,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04156,FR04156,paris_FR04156,BOBIGNY,FR,48.902504,2.4525,urban_background,False,4015.82,4.01582,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04034,FR04034,paris_FR04034,VITRY-SUR-SEINE,FR,48.775898,2.375788,urban_background,False,4568.0,4.568,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04100,FR04100,paris_FR04100,VILLEMOMBLE,FR,48.881947,2.507222,urban_background,False,5466.6,5.4666,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04051,FR04051,paris_FR04051,ARGENTEUIL,FR,48.95139,2.223611,urban_background,False,8298.57,8.29857,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04029,FR04029,paris_FR04029,VERSAILLES,FR,48.799168,2.130556,urban_background,False,9154.49,9.15449,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04024,FR04024,paris_FR04024,GONESSE,FR,48.99083,2.444722,urban_background,False,10750.53,10.75053,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04098,FR04098,paris_FR04098,LOGNES,FR,48.84028,2.635278,urban_background,False,12149.91,12.14991,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04149,FR04149,paris_FR04149,MONTGERON,FR,48.7067,2.4572,urban_background,False,12247.94,12.24794,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04319,FR04319,paris_FR04319,TREMBLAY-EN-FRANCE,FR,48.95555,2.575278,urban_background,False,14629.9,14.6299,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov
+paris_intramuros,FR04323,FR04323,paris_FR04323,EVRY,FR,48.62722,2.429167,urban_background,False,21192.1,21.1921,gt_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,open_gov

@@ -1,0 +1,12 @@
+zone_id,network,site_id,site_name,location_type,is_sensor_excluded,latitude,longitude,signed_dist_m,inside_polygon,min_dist_to_aurn_m,distinct_from_aurn_gt250m,start_date,end_date,kept_separate_from_baseline_aurn
+caz_portsmouth,AirQualityEngland,GOS1,Tichborne Way,Urban Traffic,False,50.821611,-1.163939,4705.22,False,5469.3,True,2012-05-16,2019-06-30,True
+caz_tyneside,AirQualityEngland,NCA04,Newcastle Percy Street,Urban Traffic,False,54.97776,-1.61444,-203.65,True,256.3,True,2014-01-01,2020-12-31,True
+caz_tyneside,DEFRA_LMAM,NCA2,Newcastle Percy Street,Urban Traffic,False,54.977778,-1.614444,-201.99,True,256.1,True,2014-01-01,ongoing,True
+caz_tyneside,DEFRA_LMAM,NCA5,Newcastle Pilgrim Street,Urban Traffic,False,54.971111,-1.609167,-67.5,True,799.2,True,2014-01-01,ongoing,True
+caz_tyneside,AirQualityEngland,NCA05,Newcastle Pilgrim Street,Urban Traffic,False,54.970984,-1.609028,-56.53,True,814.3,True,2014-01-01,2020-12-31,True
+caz_tyneside,AirQualityEngland,GA2,Gateshead Bottle Bank,Urban Traffic,False,54.965944,-1.604438,144.95,False,1423.9,True,2015-01-01,ongoing,True
+caz_tyneside,AirQualityEngland,GA005,Gateshead Tyne Bridge,Urban Traffic,False,54.965696,-1.603455,199.31,False,1468.6,True,2018-04-06,ongoing,True
+caz_tyneside,AirQualityEngland,GA3,Gateshead Lychgate Court,Urban Traffic,False,54.962008,-1.597121,772.89,False,2000.9,True,2015-01-01,ongoing,True
+caz_tyneside,AirQualityEngland,GA1,Gateshead A1 Dunston,Urban Traffic,False,54.951529,-1.649945,1684.64,False,3900.2,True,2015-01-01,ongoing,True
+caz_tyneside,AirQualityEngland,NTC01,North Tyneside Coast Road,Urban Traffic,False,54.996476,-1.558763,3329.03,False,2596.1,True,2019-01-01,ongoing,True
+lez_glasgow,SAQN,SAQN_ENDPOINT_STATUS,SAQN openair RData unavailable (HTTP 500; baseline Glasgow AURN GHSR/GLA4/GLKP intact),audit_note,False,,,,False,,False,,,True

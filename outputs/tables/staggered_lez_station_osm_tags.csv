@@ -1,0 +1,100 @@
+zone_id,raw_station_code,eoi_code,station_id,station_name,country,latitude,longitude,site_class,inside_polygon,signed_dist_m,signed_dist_km,ring_band,perimeter_straddle_flag,coord_source,polygon_version,polygon_license_class
+caz_sheffield,SHDG,,caz_sheffield_SHDG,Sheffield Devonshire Green,GB,53.378622,-1.478096,urban_background,True,-407.11,-0.40711,inside,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+caz_sheffield,SHBR,,caz_sheffield_SHBR,Sheffield Barnsley Road,GB,53.40495,-1.455815,roadside_kerbside,False,1839.76,1.83976,0_2km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+caz_tyneside,NEWC,,caz_tyneside_NEWC,Newcastle Centre,GB,54.97825,-1.610528,urban_background,True,-164.98,-0.16498,inside,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+caz_tyneside,NCA3,,caz_tyneside_NCA3,Newcastle Cradlewell Roadside,GB,54.986405,-1.595362,roadside_kerbside,False,745.77,0.74577,0_2km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+caz_tyneside,SUNR,,caz_tyneside_SUNR,Sunderland Wessington Way,GB,54.91839,-1.408391,roadside_kerbside,False,13724.02,13.72402,4_15km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+lez_glasgow,GLA4,,lez_glasgow_GLA4,Glasgow Kerbside,GB,55.85894,-4.259122,roadside_kerbside,True,-358.46,-0.35846,inside,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+lez_glasgow,GLKP,,lez_glasgow_GLKP,Glasgow Townhead,GB,55.865782,-4.243631,urban_background,True,-324.48,-0.32448,inside,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+lez_glasgow,GHSR,,lez_glasgow_GHSR,Glasgow High Street,GB,55.860936,-4.238214,roadside_kerbside,True,-22.29,-0.02229,inside,True,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+lez_glasgow,GGWR,,lez_glasgow_GGWR,Glasgow Great Western Road,GB,55.872038,-4.270936,roadside_kerbside,False,410.43,0.41043,0_2km,False,defra_aurn_rdata_ogl3,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1525A,ES1525A,lez_madrid_ES1525A,Cuatro Caminos,ES,40.445544,-3.70713,roadside_kerbside,True,-2723.89,-2.72389,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1938A,ES1938A,lez_madrid_ES1938A,Castellana,ES,40.43989,-3.690373,roadside_kerbside,True,-2520.84,-2.52084,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES0118A,ES0118A,lez_madrid_ES0118A,Escuelas Aguirre,ES,40.421553,-3.682316,roadside_kerbside,True,-1928.81,-1.92881,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1939A,ES1939A,lez_madrid_ES1939A,Parque del Retiro,ES,40.414444,-3.6825,urban_background,True,-1651.4,-1.6514,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1422A,ES1422A,lez_madrid_ES1422A,Plaza del Carmen,ES,40.419209,-3.703166,urban_background,True,-1560.14,-1.56014,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1940A,ES1940A,lez_madrid_ES1940A,Plaza Castilla,ES,40.465584,-3.688745,roadside_kerbside,True,-1538.07,-1.53807,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES0120A,ES0120A,lez_madrid_ES0120A,Ramón y Cajal,ES,40.451473,-3.677349,roadside_kerbside,True,-1185.44,-1.18544,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1937A,ES1937A,lez_madrid_ES1937A,Méndez Álvaro,ES,40.398099,-3.686814,urban_background,True,-982.76,-0.98276,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES0115A,ES0115A,lez_madrid_ES0115A,Plaza de España,ES,40.423882,-3.712257,roadside_kerbside,True,-904.19,-0.90419,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1521A,ES1521A,lez_madrid_ES1521A,Barrio del Pilar,ES,40.478232,-3.711536,roadside_kerbside,True,-248.32,-0.24832,inside,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES0126A,ES0126A,lez_madrid_ES0126A,Farolillo,ES,40.394782,-3.731836,urban_background,False,1130.54,1.13054,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1193A,ES1193A,lez_madrid_ES1193A,Casa de Campo,ES,40.419358,-3.747345,urban_background,False,1399.22,1.39922,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1426A,ES1426A,lez_madrid_ES1426A,Moratalaz,ES,40.407952,-3.64531,roadside_kerbside,False,1518.49,1.51849,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1943A,ES1943A,lez_madrid_ES1943A,Plaza Elíptica,ES,40.385034,-3.718768,roadside_kerbside,False,1548.23,1.54823,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1944A,ES1944A,lez_madrid_ES1944A,Sanchinarro,ES,40.494201,-3.660517,urban_background,False,1715.88,1.71588,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES0124A,ES0124A,lez_madrid_ES0124A,Arturo Soria,ES,40.440046,-3.639242,urban_background,False,1717.24,1.71724,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1947A,ES1947A,lez_madrid_ES1947A,Tres Olivos,ES,40.500548,-3.689731,urban_background,False,1727.99,1.72799,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1532A,ES1532A,lez_madrid_ES1532A,Vallecas,ES,40.388148,-3.651529,urban_background,False,1926.42,1.92642,0_2km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1893A,ES1893A,lez_madrid_ES1893A,Parque Juan Carlos I (hist.),ES,40.4567,-3.6095,urban_background,False,4549.3,4.5493,4_15km,False,es_madrid_historical_registry,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1946A,ES1946A,lez_madrid_ES1946A,Juan Carlos I,ES,40.465144,-3.609031,urban_background,False,4770.33,4.77033,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES0125A,ES0125A,lez_madrid_ES0125A,Villaverde,ES,40.347147,-3.713317,urban_background,False,5077.92,5.07792,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1945A,ES1945A,lez_madrid_ES1945A,El Pardo,ES,40.51807,-3.77461,urban_background,False,5344.21,5.34421,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1941A,ES1941A,lez_madrid_ES1941A,Ensanche de Vallecas,ES,40.373012,-3.612139,urban_background,False,5645.93,5.64593,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1894A,ES1894A,lez_madrid_ES1894A,Ensanche de Vallecas (hist.),ES,40.3728,-3.6122,urban_background,False,5653.65,5.65365,4_15km,False,es_madrid_historical_registry,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1942A,ES1942A,lez_madrid_ES1942A,Urb. Embajada,ES,40.462363,-3.580565,urban_background,False,7076.62,7.07662,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+lez_madrid,ES1645A,ES1645A,lez_madrid_ES1645A,Barajas Pueblo,ES,40.476918,-3.580026,urban_background,False,7471.63,7.47163,4_15km,False,es_madrid_datos_abiertos_212629,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04150,FR04150,paris_FR04150,LA DEFENSE,FR,48.891388,2.240556,urban_background,True,-1702.43,-1.70243,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04146,FR04146,paris_FR04146,IVRY-SUR-SEINE,FR,48.8175,2.395,urban_background,True,-960.44,-0.96044,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04101,FR04101,paris_FR04101,CHAMPIGNY-SUR-MARNE,FR,48.816387,2.5175,urban_background,True,-783.72,-0.78372,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04034,FR04034,paris_FR04034,VITRY-SUR-SEINE,FR,48.775898,2.375788,urban_background,True,-733.81,-0.73381,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04002,FR04002,paris_FR04002,GENNEVILLIERS,FR,48.93032,2.29435,urban_background,True,-728.21,-0.72821,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04059,FR04059,paris_FR04059,SAINT-DENIS,FR,48.93722,2.361667,urban_background,True,-559.11,-0.55911,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04156,FR04156,paris_FR04156,BOBIGNY,FR,48.902504,2.4525,urban_background,True,-539.05,-0.53905,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04058,FR04058,paris_FR04058,Auto A1 -Saint-Denis,FR,48.925278,2.356667,roadside_kerbside,True,-303.82,-0.30382,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04018,FR04018,paris_FR04018,AUBERVILLIERS,FR,48.9039,2.3847,urban_background,True,-195.27,-0.19527,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04017,FR04017,paris_FR04017,NEUILLY-SUR-SEINE,FR,48.88139,2.278056,urban_background,True,-184.4,-0.1844,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04123,FR04123,paris_FR04123,RN2-PANTIN,FR,48.90222,2.390833,roadside_kerbside,True,-142.36,-0.14236,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04329,FR04329,paris_FR04329,Bld peripherique Est,FR,48.838615,2.412781,roadside_kerbside,False,64.86,0.06486,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04100,FR04100,paris_FR04100,VILLEMOMBLE,FR,48.881947,2.507222,urban_background,False,315.03,0.31503,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04012,FR04012,paris_FR04012,Place Victor Basch,FR,48.827778,2.3275,roadside_kerbside,False,889.46,0.88946,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04014,FR04014,paris_FR04014,PARIS 12eme,FR,48.837223,2.3939,urban_background,False,1030.3,1.0303,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04004,FR04004,paris_FR04004,PARIS 18eme,FR,48.891666,2.346667,urban_background,False,1079.69,1.07969,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04037,FR04037,paris_FR04037,PARIS 13eme,FR,48.82861,2.360278,urban_background,False,1259.46,1.25946,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04051,FR04051,paris_FR04051,ARGENTEUIL,FR,48.95139,2.223611,urban_background,False,2378.85,2.37885,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04029,FR04029,paris_FR04029,VERSAILLES,FR,48.799168,2.130556,urban_background,False,2511.97,2.51197,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04031,FR04031,paris_FR04031,Av Champs Elysees,FR,48.86877,2.311231,roadside_kerbside,False,2540.28,2.54028,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04060,FR04060,paris_FR04060,PARIS 7eme,FR,48.8572,2.2933,urban_background,False,2570.5,2.5705,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04131,FR04131,paris_FR04131,Boulevard Haussmann,FR,48.873333,2.330278,roadside_kerbside,False,3011.01,3.01101,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04118,FR04118,paris_FR04118,Place de l'Opéra,FR,48.870274,2.3325,roadside_kerbside,False,3386.92,3.38692,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04141,FR04141,paris_FR04141,Quai des Celestins,FR,48.85278,2.360556,roadside_kerbside,False,3696.57,3.69657,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04071,FR04071,paris_FR04071,Rue Bonaparte,FR,48.856388,2.335278,roadside_kerbside,False,4087.58,4.08758,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04055,FR04055,paris_FR04055,PARIS 1er Les Halles,FR,48.86212,2.344616,urban_background,False,4358.93,4.35893,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04143,FR04143,paris_FR04143,PARIS Centre,FR,48.859,2.351,urban_background,False,4498.81,4.49881,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04024,FR04024,paris_FR04024,GONESSE,FR,48.99083,2.444722,urban_background,False,5287.62,5.28762,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04149,FR04149,paris_FR04149,MONTGERON,FR,48.7067,2.4572,urban_background,False,5382.94,5.38294,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04098,FR04098,paris_FR04098,LOGNES,FR,48.84028,2.635278,urban_background,False,5898.65,5.89865,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04319,FR04319,paris_FR04319,TREMBLAY-EN-FRANCE,FR,48.95555,2.575278,urban_background,False,7462.4,7.4624,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_annulus,FR04323,FR04323,paris_FR04323,EVRY,FR,48.62722,2.429167,urban_background,False,13434.49,13.43449,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04060,FR04060,paris_FR04060,PARIS 7eme,FR,48.8572,2.2933,urban_background,True,-8130.13,-8.13013,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04141,FR04141,paris_FR04141,Quai des Celestins,FR,48.85278,2.360556,roadside_kerbside,True,-7608.29,-7.60829,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04071,FR04071,paris_FR04071,Rue Bonaparte,FR,48.856388,2.335278,roadside_kerbside,True,-7400.78,-7.40078,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04012,FR04012,paris_FR04012,Place Victor Basch,FR,48.827778,2.3275,roadside_kerbside,True,-7254.88,-7.25488,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04143,FR04143,paris_FR04143,PARIS Centre,FR,48.859,2.351,urban_background,True,-7025.95,-7.02595,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04055,FR04055,paris_FR04055,PARIS 1er Les Halles,FR,48.86212,2.344616,urban_background,True,-6714.31,-6.71431,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04037,FR04037,paris_FR04037,PARIS 13eme,FR,48.82861,2.360278,urban_background,True,-6669.07,-6.66907,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04031,FR04031,paris_FR04031,Av Champs Elysees,FR,48.86877,2.311231,roadside_kerbside,True,-6488.43,-6.48843,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04118,FR04118,paris_FR04118,Place de l'Opéra,FR,48.870274,2.3325,roadside_kerbside,True,-5901.19,-5.90119,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04131,FR04131,paris_FR04131,Boulevard Haussmann,FR,48.873333,2.330278,roadside_kerbside,True,-5596.71,-5.59671,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04017,FR04017,paris_FR04017,NEUILLY-SUR-SEINE,FR,48.88139,2.278056,urban_background,True,-5567.51,-5.56751,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04014,FR04014,paris_FR04014,PARIS 12eme,FR,48.837223,2.3939,urban_background,True,-4752.83,-4.75283,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04146,FR04146,paris_FR04146,IVRY-SUR-SEINE,FR,48.8175,2.395,urban_background,True,-3959.81,-3.95981,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04329,FR04329,paris_FR04329,Bld peripherique Est,FR,48.838615,2.412781,roadside_kerbside,True,-3723.52,-3.72352,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04004,FR04004,paris_FR04004,PARIS 18eme,FR,48.891666,2.346667,urban_background,True,-3425.86,-3.42586,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04150,FR04150,paris_FR04150,LA DEFENSE,FR,48.891388,2.240556,urban_background,True,-2708.49,-2.70849,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04123,FR04123,paris_FR04123,RN2-PANTIN,FR,48.90222,2.390833,roadside_kerbside,True,-2377.55,-2.37755,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04018,FR04018,paris_FR04018,AUBERVILLIERS,FR,48.9039,2.3847,urban_background,True,-2033.28,-2.03328,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04101,FR04101,paris_FR04101,CHAMPIGNY-SUR-MARNE,FR,48.816387,2.5175,urban_background,True,-783.72,-0.78372,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04034,FR04034,paris_FR04034,VITRY-SUR-SEINE,FR,48.775898,2.375788,urban_background,True,-733.81,-0.73381,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04002,FR04002,paris_FR04002,GENNEVILLIERS,FR,48.93032,2.29435,urban_background,True,-728.21,-0.72821,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04059,FR04059,paris_FR04059,SAINT-DENIS,FR,48.93722,2.361667,urban_background,True,-559.11,-0.55911,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04156,FR04156,paris_FR04156,BOBIGNY,FR,48.902504,2.4525,urban_background,True,-539.05,-0.53905,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04058,FR04058,paris_FR04058,Auto A1 -Saint-Denis,FR,48.925278,2.356667,roadside_kerbside,True,-303.82,-0.30382,inside,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04100,FR04100,paris_FR04100,VILLEMOMBLE,FR,48.881947,2.507222,urban_background,False,315.03,0.31503,0_2km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04051,FR04051,paris_FR04051,ARGENTEUIL,FR,48.95139,2.223611,urban_background,False,2378.85,2.37885,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04029,FR04029,paris_FR04029,VERSAILLES,FR,48.799168,2.130556,urban_background,False,2511.97,2.51197,2_4km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04024,FR04024,paris_FR04024,GONESSE,FR,48.99083,2.444722,urban_background,False,5287.62,5.28762,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04149,FR04149,paris_FR04149,MONTGERON,FR,48.7067,2.4572,urban_background,False,5382.94,5.38294,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04098,FR04098,paris_FR04098,LOGNES,FR,48.84028,2.635278,urban_background,False,5898.65,5.89865,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04319,FR04319,paris_FR04319,TREMBLAY-EN-FRANCE,FR,48.95555,2.575278,urban_background,False,7462.4,7.4624,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0
+paris_a86_full,FR04323,FR04323,paris_FR04323,EVRY,FR,48.62722,2.429167,urban_background,False,13434.49,13.43449,4_15km,False,fr_lcsqa_dataset_d_xml_lov2,v2.0_2026-12-28,odbl_1_0

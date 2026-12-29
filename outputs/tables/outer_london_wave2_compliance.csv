@@ -1,0 +1,21 @@
+series_type,period,phase,zone,compliance_pct,noncompliant_pct,source,inner_london_compliance_pct,outer_minus_inner_pp,nox_noncompliant_emission_share_pct
+tfl_anpr_observed,2020-06,pre_wave2_start,Outer London,75.0,25.0,TfL / GLA ULEZ Expansion Impact Assessment & Outer London ANPR baseline (Jun 2020 approx. 75%),,,
+tfl_anpr_observed,2021-11,wave2_launch_month,Outer London,85.0,15.0,TfL / GLA Outer London ANPR car/vehicle compliance estimate at Inner ULEZ launch (Nov 2021 ~85%),,,
+tfl_anpr_observed,2022-05,wave2_post_consultation_launch,Outer London,85.0,15.0,GLA / TfL London-Wide ULEZ Expansion Consultation & One-Year Report (May 2022: 85.0% in Outer London),,,
+tfl_anpr_observed,2023-03,wave2_post_w3_anticipation,Outer London,90.0,10.0,TfL Outer London ANPR compliance update (Mar 2023: ~90% of cars compliant),,,
+tfl_anpr_observed,2023-06,wave2_end_pre_wave3,Outer London,90.9,9.1,GLA / TfL London-Wide ULEZ One-Year Report (Mar 2025): 90.9% compliant in Outer London in Jun 2023,,,
+tfl_anpr_observed,2023-09,post_wave3_reference,Outer London,95.2,4.8,GLA / TfL London-Wide ULEZ First-Month / One-Year Report: 95.2% compliant in Outer London in Sep 2023,,,
+dvla_veh0105_veh1111_registry,2020 Q3,wave2_pre,Outer London,68.43,31.57,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,70.32,-1.8899999999999864,76.19
+dvla_veh0105_veh1111_registry,2020 Q4,wave2_pre,Outer London,68.7,31.3,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,70.75,-2.049999999999997,76.14
+dvla_veh0105_veh1111_registry,2021 Q1,wave2_pre,Outer London,72.01,27.99,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,74.2,-2.1899999999999977,73.34
+dvla_veh0105_veh1111_registry,2021 Q2,wave2_pre,Outer London,72.38,27.62,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,74.85,-2.469999999999999,73.29
+dvla_veh0105_veh1111_registry,2021 Q3,wave2_pre,Outer London,72.97,27.03,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,76.11,-3.1400000000000006,73.17
+dvla_veh0105_veh1111_registry,2021 Q4,wave2_post_pre_w3_ann,Outer London,73.36,26.64,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,76.78,-3.4200000000000017,73.14
+dvla_veh0105_veh1111_registry,2022 Q1,wave2_post_pre_w3_ann,Outer London,75.96000000000001,24.04,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,79.31,-3.3499999999999943,70.66
+dvla_veh0105_veh1111_registry,2022 Q2,wave2_post_pre_w3_ann,Outer London,76.27,23.73,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,79.49,-3.219999999999999,70.54
+dvla_veh0105_veh1111_registry,2022 Q3,wave2_post_pre_w3_ann,Outer London,76.57,23.43,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,79.64,-3.0700000000000074,70.45
+dvla_veh0105_veh1111_registry,2022 Q4,wave2_post_w3_anticipation,Outer London,76.96000000000001,23.04,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,79.89,-2.9299999999999926,70.36
+dvla_veh0105_veh1111_registry,2023 Q1,wave2_post_w3_anticipation,Outer London,79.68,20.32,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,82.14,-2.4599999999999937,67.4
+dvla_veh0105_veh1111_registry,2023 Q2,wave2_post_w3_anticipation,Outer London,80.35,19.65,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,82.36,-2.010000000000005,67.14
+dvla_veh0105_veh1111_registry,2023 Q3,wave2_post_w3_anticipation,Outer London,81.22,18.78,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,82.63,-1.4099999999999966,66.76
+dvla_veh0105_veh1111_registry,2023 Q4,post_wave3_reference,Outer London,81.61,18.39,UK DfT/DVLA VEH0105 (Outer London body x fuel) x VEH1111 (GB Euro-class shares); OGL v3.0,82.88,-1.269999999999996,66.58

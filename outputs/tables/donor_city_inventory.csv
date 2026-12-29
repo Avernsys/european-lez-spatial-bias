@@ -1,0 +1,42 @@
+country,donor_city_id,donor_city_label,registry,pool_scope,is_capital,policy_flag,in_purified_urban_pool,n_stations,n_roadside,n_background,n_rural,n_industrial,first_date,last_date,n_days_no2,n_days_nox,n_days_no,n_days_pm25,n_days_pm10,mean_no2_ug_m3
+FR,fr_amiens,Amiens,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,2,1,1,0,0,2018-01-01,2024-12-31,2294,2162,2163,3130,2267,14.114137141971717
+FR,fr_brest,Brest,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,2,1,1,0,0,2018-01-01,2024-12-31,4911,4680,4680,3149,4654,16.123843834396983
+FR,fr_caen,Caen,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,3,1,2,0,0,2018-01-01,2024-12-31,6804,4759,4821,2512,6484,14.520221215058124
+FR,fr_dijon,Dijon,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,2,1,1,0,0,2018-01-01,2024-12-31,4815,4111,4136,2293,4921,15.202124067083677
+FR,fr_le_havre,Le Havre,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,2,0,2,0,0,2018-01-01,2024-12-31,2510,1591,1599,0,2484,15.152197430091352
+FR,fr_limoges,Limoges,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,2,1,1,0,0,2018-01-01,2024-12-31,2885,2861,2861,353,2760,21.982350456320184
+FR,fr_metz,Metz,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,1,0,1,0,0,2018-01-01,2024-12-31,2505,1843,1847,2284,2267,15.414848643255226
+FR,fr_mulhouse,Mulhouse,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,2,0,2,0,0,2018-01-01,2024-12-31,5075,4793,4794,2398,4724,16.764466190169244
+FR,fr_nancy,Nancy,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,2,1,1,0,0,2018-01-01,2024-12-31,4850,4566,4568,4611,2345,17.56580153511708
+FR,fr_rennes,Rennes,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,3,2,1,0,0,2018-01-01,2024-12-31,6709,6479,6481,2354,2281,19.428198789795314
+FR,fr_tours,Tours,EEA_FR_non_ZFE_2025_vigilance,national_fr,False,fr_loi_climat_2021_zfe2025_vigilance,True,1,0,1,0,0,2018-01-01,2024-12-31,2508,1894,1894,2503,1434,10.410096849370222
+GB,uk_belfast,Belfast,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,2,1,1,0,0,2018-01-01,2025-09-30,4859,4859,4858,2735,5355,30.911687444583347
+GB,uk_cardiff,Cardiff,DEFRA_AURN_non_charging_CAZ,national_uk,False,uk_defra_cap_or_m4_commuter,True,2,1,1,0,0,2018-01-01,2025-09-30,5050,5050,5050,2232,5046,19.20926792566178
+GB,uk_chesterfield,Chesterfield,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,2,1,1,0,0,2018-01-01,2025-09-30,5268,5268,5268,5549,5531,12.859215959379142
+GB,uk_coventry,Coventry,DEFRA_AURN_non_charging_CAZ,national_uk,False,uk_defra_cap_or_m4_commuter,True,2,1,1,0,0,2018-01-01,2025-09-30,5589,5589,5588,3095,5005,20.198467499317132
+GB,uk_hull,Kingston upon Hull,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,2,1,1,0,0,2018-01-01,2025-09-30,5383,5383,5383,3105,4825,20.6308915120967
+GB,uk_leamington,Leamington Spa,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,2,1,1,0,0,2018-01-01,2025-09-30,5385,5385,5383,5411,5383,14.123746079984373
+GB,uk_leeds,Leeds,DEFRA_AURN_non_charging_CAZ,national_uk,False,uk_defra_cap_or_m4_commuter,True,2,1,1,0,0,2018-01-01,2025-09-30,5392,5392,5392,5386,5218,23.02299307032145
+GB,uk_leicester,Leicester,DEFRA_AURN_non_charging_CAZ,national_uk,False,uk_defra_cap_or_m4_commuter,True,2,1,1,0,0,2018-01-01,2025-09-30,5452,5452,5452,3096,4778,25.021516371758864
+GB,uk_liverpool,Liverpool/Merseyside,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,4,2,2,0,0,2018-01-01,2025-09-30,10435,10435,10433,5191,6996,18.63640709161408
+GB,uk_manchester,Greater Manchester,DEFRA_AURN_non_charging_CAZ,national_uk,False,uk_defra_cap_or_m4_commuter,True,4,2,2,0,0,2018-01-01,2025-09-30,11016,11016,11016,5358,7391,23.9451498479364
+GB,uk_middlesbrough,Teesside/Middlesbrough,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,2,1,1,0,0,2018-01-01,2025-09-30,5543,5543,5543,5034,2670,14.268390640828455
+GB,uk_nottingham,Nottingham,DEFRA_AURN_non_charging_CAZ,national_uk,False,uk_defra_cap_or_m4_commuter,True,1,1,0,0,0,2018-01-01,2025-09-30,2781,2781,2781,320,2693,26.739879268831125
+GB,uk_plymouth,Plymouth,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,2,1,1,0,0,2018-01-01,2025-09-30,5140,5140,5131,2718,2764,15.835669640291664
+GB,uk_reading,Reading,DEFRA_AURN_non_charging_CAZ,national_uk,False,uk_defra_cap_or_m4_commuter,True,1,0,1,0,0,2018-01-01,2025-09-30,2419,2419,2419,2437,2462,17.667573644709517
+GB,uk_southampton,Southampton,DEFRA_AURN_non_charging_CAZ,national_uk,False,uk_defra_cap_or_m4_commuter,True,2,1,1,0,0,2018-01-01,2025-09-30,5393,5393,5393,3035,5232,26.015746839386946
+GB,uk_stoke,Stoke-on-Trent,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,2,1,1,0,0,2018-01-01,2025-09-30,5521,5521,5521,3071,5025,29.75550358443787
+GB,uk_sunderland,Sunderland,DEFRA_AURN_non_charging_CAZ,national_uk,False,clean_urban_non_lez,True,2,1,1,0,0,2018-01-01,2025-09-30,4948,4948,4949,3007,2164,13.505644824507394
+NL,nl_cabauw,Cabauw/Lopik,RIVM_NL_non_LEZ,national_nl,False,nl_rural_tower_excluded_urban,False,1,0,0,1,0,2019-01-01,2024-12-31,2143,1932,1932,0,2095,12.76493119820566
+NL,nl_dordrecht,Dordrecht,RIVM_NL_non_LEZ,national_nl,False,clean_urban_non_lez,True,1,0,1,0,0,2019-01-01,2024-12-31,2166,2037,2037,0,2138,16.596818503959486
+NL,nl_eibergen,Eibergen,RIVM_NL_non_LEZ,national_nl,False,nl_rural_tower_excluded_urban,False,1,0,0,1,0,2019-01-01,2024-12-31,2167,1969,1969,0,2139,10.792875046698779
+NL,nl_groningen,Groningen,RIVM_NL_non_LEZ,national_nl,False,nl_zes_2025_prep_truncated_2024,True,2,1,1,0,0,2019-01-01,2024-12-31,4300,3833,3833,0,2154,13.199078014473862
+NL,nl_heerlen,Heerlen,RIVM_NL_non_LEZ,national_nl,False,clean_urban_non_lez,True,1,1,0,0,0,2019-01-01,2024-12-31,2167,2159,2159,0,2135,18.564976209519436
+NL,nl_maassluis,Maassluis,RIVM_NL_non_LEZ,national_nl,False,nl_industrial_excluded_urban,False,1,0,0,0,1,2019-01-01,2024-12-31,2173,2077,2077,2129,2154,25.00283972117458
+NL,nl_nijmegen,Nijmegen,RIVM_NL_non_LEZ,national_nl,False,nl_zes_2025_prep_truncated_2024,True,2,1,1,0,0,2019-01-01,2024-12-31,4348,4293,4293,0,2155,19.997456385231718
+NL,nl_ridderkerk,Ridderkerk,RIVM_NL_non_LEZ,national_nl,False,nl_rotterdam_ring_suburb,True,1,1,0,0,0,2019-01-01,2024-12-31,2182,2097,2097,2160,2171,25.481903927827457
+NL,nl_schiedam,Schiedam,RIVM_NL_non_LEZ,national_nl,False,nl_rotterdam_ring_suburb,True,1,0,1,0,0,2019-01-01,2024-12-31,2179,2112,2112,0,2169,25.02232403369099
+NL,nl_veldhoven,Veldhoven,RIVM_NL_non_LEZ,national_nl,False,nl_eindhoven_2022_lez_suburb_excluded,False,1,0,1,0,0,2019-01-01,2024-12-31,2169,2022,2023,0,2156,13.032363458262715
+NL,nl_vredepeel,Vredepeel,RIVM_NL_non_LEZ,national_nl,False,nl_rural_tower_excluded_urban,False,1,0,0,1,0,2019-01-01,2024-12-31,2173,2048,2048,0,2143,12.730600562939706
+NL,nl_wieringerwerf,Wieringerwerf,RIVM_NL_non_LEZ,national_nl,False,nl_rural_tower_excluded_urban,False,1,0,0,1,0,2019-01-01,2024-12-31,2156,1832,1832,0,2074,11.285436418721847
+NL,nl_zierikzee,Zierikzee,RIVM_NL_non_LEZ,national_nl,False,nl_rural_tower_excluded_urban,False,1,0,0,1,0,2019-01-01,2024-12-31,2161,1703,1707,0,0,11.643812534138666

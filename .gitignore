@@ -1,0 +1,35 @@
+# Data & large binaries
+data/raw/
+data/processed/
+data/fleet_cache/
+*.osm.pbf
+*.graphml
+*.parquet
+*.gpkg
+*.gdb/
+*.shp
+*.shx
+*.dbf
+*.prj
+*.tif
+*.nc
+*.csv.gz
+*.zip
+
+# Python & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets & OS
+.env
+.env.*
+.DS_Store
+
+# Temp outputs & mixed-license runtime joins (ODbL 1.0 vs CC-BY 4.0 separation)
+outputs/tmp/
+outputs/tables/stage2_station_joined.csv

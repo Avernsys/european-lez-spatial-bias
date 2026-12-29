@@ -1,0 +1,66 @@
+# City slate locked 2026-12-21 for Project #5 (lez-circuity-spillovers).
+# Policy dates, official polygon URLs, and open-data licenses verified against primary sources
+# (see docs/LITERATURE_NOTES.md and outputs/tables/policy_polygons_summary.csv).
+
+cities:
+  london:
+    role: primary_empirical
+    country: GB
+    metric_epsg: 27700
+    lez_policy: "London-wide ULEZ expansion"
+    lez_announcement_date: "2022-11-25"
+    lez_effective_date: "2023-08-29"
+    prior_stages:
+      - name: "Central London ULEZ"
+        announcement_date: "2017-04"
+        effective_date: "2019-04-08"
+      - name: "Inner London ULEZ (North/South Circular)"
+        announcement_date: "2018-06-08"
+        effective_date: "2021-10-25"
+    lez_source: "https://data.london.gov.uk/download/vd455/0cab9a8b-ca8a-47b0-aaf8-0e77a9041a19/LondonWideUltraLowEmissionZone.geojson"
+    lez_license: "OGL v2.0 (Greater London Authority / TfL)"
+    air_quality_source: "imperial_erg_londonair_rdata_laqn"  # DEFRA AURN / UK-AIR SOS audited separately in exterior_monitor_ceiling_audit.csv
+    deprivation_source: "UK ONS IMD 2019 (OGL v3.0)"
+    traffic_source: "UK DfT Road Traffic Counts AADF (OGL v3.0)"
+    h3_resolution: 7
+
+  paris:
+    role: primary_empirical
+    country: FR
+    metric_epsg: 2154
+    lez_policy: "Grand Paris ZFE-m (Crit'Air 4 inside A86)"
+    lez_announcement_date: "2020-12-01"
+    lez_effective_date: "2021-06-01"
+    prior_and_later_stages:
+      - name: "Crit'Air 5 / Unclassified inside A86"
+        effective_date: "2019-07-01"
+      - name: "Crit'Air 3 inside A86 (zero-fine periode pedagogique extended to 2028; weak-enforcement contrast)"
+        announcement_date: "2024-12-16"
+        effective_date: "2025-01-01"
+    lez_source: "OSM MGP A86 boundary=low_emission_zone (ODbL) + Ville de Paris ZFE https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/zone-a-faibles-emissions/exports/geojson (Licence Ouverte 2.0)"
+    lez_license: "ODbL / Licence Ouverte 2.0"
+    air_quality_source: "eea_parquet_paris_greater_city"
+    deprivation_source: "INSEE Filosofi 2021 200m (Licence Ouverte 2.0)"
+    traffic_source: "opendata.paris.fr comptages-routiers-permanents (Licence Ouverte v2.0)"
+    h3_resolution: 7
+
+  amsterdam:
+    role: primary_empirical
+    country: NL
+    metric_epsg: 28992
+    lez_policy: "Amsterdam Milieuzone Freight/Trucks Euro 6+ (inside A10) & ZEZ-F"
+    lez_announcement_date: "2019-10-01"
+    lez_effective_date: "2022-01-01"
+    prior_and_later_stages:
+      - name: "Milieuzone diesel cars/vans Euro 4+ inside A10"
+        announcement_date: "2019-10-01"
+        effective_date: "2020-11-01"
+      - name: "ZEZ-F newly registered vans/trucks (initial S100 footprint; transitional Euro 5/6 exemptions to 2027-2030)"
+        announcement_date: "2023-06"
+        effective_date: "2025-01-01"
+    lez_source: "https://api.data.amsterdam.nl/v1/milieuzones2025/vracht_en_bestelauto?_format=geojson UNION https://api.data.amsterdam.nl/v1/milieuzones2025/personenauto?_format=geojson (unified A10+S100)"
+    lez_license: "CC0 / Gemeente Amsterdam & NDW Open Data"
+    air_quality_source: "rivm_luchtmeetnet_validated_csv"
+    deprivation_source: "CBS Wijken en Buurten 2023 finalized income via PDOK (CC-BY 4.0)"
+    traffic_source: "NDW Open Data (live DATEX II; historical Dexter portal requires account)"
+    h3_resolution: 7

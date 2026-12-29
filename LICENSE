@@ -1,0 +1,86 @@
+# Dual Code & Open-Data License — `european-lez-spatial-bias`
+
+Copyright (c) 2026 Avernsys Inc.
+
+This repository is dual-licensed to respect both open-source software reuse and OpenStreetMap's
+Open Database License (ODbL 1.0) share-alike and Collective Database obligations, while ensuring
+100% commercial-safe public-domain and permissive open-government licensing across all non-OSM
+tables:
+
+1. **Software, Analysis Scripts, Tests, and Configuration** (`src/`, `tests/`, `config/`,
+   `pyproject.toml`): licensed under the **MIT License** below.
+2. **OpenStreetMap-Derived Aggregate Tables (Strictly Isolated under ODbL 1.0):**
+   - OSM-fallback policy boundary and station-to-OSM-polygon tag tables (ODbL §4.4 Collective
+     Database isolation): `outputs/tables/policy_polygons_osm_odbl.csv` (Paris A86 `rel 9979634`,
+     Sheffield `rel 16389126`, Glasgow `rel 17878889`, Tyneside `way 1338896773`, Madrid M-30
+     `rel 5518772`) and `outputs/tables/staggered_lez_station_osm_tags.csv`.
+   Both tables are derived from OpenStreetMap data (`© OpenStreetMap contributors`, downloaded via
+   Geofabrik PBF extracts) and made available under the **Open Database License (ODbL) v1.0**
+   (<https://opendatacommons.org/licenses/odbl/1-0/>).
+3. **Non-OSM Open-Government & Public-Domain Reanalysis Tables:**
+   The exhaustive table-by-table license catalog covering all 85 committed CSV tables in
+   `outputs/tables/` is maintained in [`outputs/tables/DATA_LICENSES.md`](outputs/tables/DATA_LICENSES.md).
+
+---
+
+## 1. MIT License (Code, Tests & Config)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 2. OpenStreetMap & ODbL 1.0 Notice (Isolated OSM-Derived Tables)
+
+The isolated OSM-derived tables listed in Section 2 (`policy_polygons_osm_odbl.csv` and
+`staggered_lez_station_osm_tags.csv`, covering Paris A86 `rel 9979634`, Sheffield `rel 16389126`,
+Glasgow `rel 17878889`, Tyneside `way 1338896773`, and Madrid M-30 `rel 5518772`) are derived
+from OpenStreetMap data:
+
+- Attribution: `© OpenStreetMap contributors` (<https://www.openstreetmap.org/copyright>)
+- Extracts: Geofabrik GmbH (<https://download.geofabrik.de/>)
+- License: Open Database License (ODbL) v1.0 (<https://opendatacommons.org/licenses/odbl/1-0/>)
+
+These tables are kept strictly separated on disk from all non-OSM open-government and public-domain
+tables (ODbL §4.4 Collective Database boundary) and joined strictly in memory at runtime.
+
+---
+
+## 3. Upstream Open-Government & Public-Domain Data Attributions
+
+Non-OSM air-quality, meteorological, traffic, vehicle-registry, and open-government policy-boundary
+tables in `outputs/tables/` are derived from:
+
+- **Meteorology (US Government Public Domain, 17 U.S.C. § 105):**
+  NASA Langley Research Center (LaRC) POWER Project MERRA-2 / CERES reanalysis
+  (<https://power.larc.nasa.gov/>). Optional user-configured Copernicus CDS ERA5 support
+  (`cdsapi`) is provided for users supplying personal CDS credentials under the Copernicus Licence.
+- **UK Air Quality, Traffic, Vehicle Stock & MOT Data (Open Government Licence v3.0 / v2.0):**
+  Contains public sector information licensed under the Open Government Licence v3.0 (DEFRA
+  UK-AIR AURN, AirQualityEngland, DEFRA LMAM, UK Department for Transport Road Traffic Statistics
+  AADF & `VEH0105`/`VEH0142`, UK DVSA Open MOT Test Results) and OGL v2.0 (Greater London
+  Authority / Transport for London ULEZ GIS polygons; Environmental Research Group, Imperial
+  College London — LondonAir LAQN).
+- **European Air Quality & Policy Polygons (CC-BY 4.0 / Licence Ouverte v2.0 / CC0 1.0):**
+  European Environment Agency (EEA) Air Quality Download Service (CC-BY 4.0); LCSQA-INERIS, Ville
+  de Paris, Grand Lyon / BNZFE, and French SDES DiDo `PARC` registries (Licence Ouverte v2.0);
+  IRCELINE / VMM / Bruxelles Mobilité / Stad Antwerpen / Stad Gent (CC-BY 4.0 / CC0 1.0 / Flemish
+  Open Data); Ayuntamiento de Madrid Geoportal (CC-BY 4.0); RIVM Luchtmeetnet and Gemeente
+  Amsterdam Datapunt (CC0 1.0); UK local authorities (West of England Combined Authority,
+  Birmingham City Council, City of Bradford Metropolitan District Council, Cleaner Air Portsmouth,
+  OGL v3.0); Oxford COVID-19 Government Response Tracker (OxCGRT, CC-BY 4.0).

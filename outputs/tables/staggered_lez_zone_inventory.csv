@@ -1,0 +1,20 @@
+zone_id,city_label,country,enforcement_date,window,target_fleet_scope,includes_private_cars,enforcement_type,is_core_paper1,n_stations_total,n_stations_inside_polygon,n_stations_inside_50m,zero_inside_flag,n_roadside,n_background,n_roadside_inside,n_background_inside,n_days_no2,n_days_no,n_days_o3,mean_no2_ug_m3
+london_wave1_central,London Wave 1 Central ULEZ,GB,2019-04-08,2018-01-01..2020-02-29,cars_and_vans_class_D,True,anpr_camera,True,17,4,4,False,12,5,2,2,28497,28412,0,36.77888572439016
+london_wave2_inner,London Wave 2 Inner ULEZ,GB,2021-10-25,2020-07-01..2023-08-28,cars_and_vans_class_D,True,anpr_camera,True,58,24,24,False,40,13,17,7,111184,107740,0,31.813036655638633
+london_wave3_outer,London Wave 3 Outer ULEZ,GB,2023-08-29,2021-11-01..2025-09-30,cars_and_vans_class_D,True,anpr_camera,True,43,20,20,False,22,19,11,9,76330,75931,0,27.26335716372627
+paris_critair4_2021,Paris ZFE-m Crit'Air 4 (Pre-Olympics),FR,2021-06-01,2018-01-01..2023-12-31,cars_and_vans_zfe,True,manual_sticker,True,19,19,19,False,8,11,8,11,46589,46392,0,32.996112435246516
+amsterdam_euro6_2022,Amsterdam Euro 6+ HGV Milieuzone,NL,2022-01-01,2019-01-01..2024-12-31,hgv_only,False,anpr_camera,True,7,7,7,False,4,3,4,3,15099,12582,0,23.62893556544372
+caz_bath,Bath CAZ (Class C),GB,2021-03-15,2019-11-01..2023-07-31,commercial_hgv_lgv_class_C,False,anpr_camera,False,1,0,1,True,1,0,0,0,1970,1970,0,24.702818125870504
+caz_birmingham,Birmingham CAZ (Class D),GB,2021-06-01,2020-05-01..2024-12-31,cars_and_vans_class_D,True,anpr_camera,False,3,1,2,False,1,2,0,1,5873,5873,5988,22.569168036495764
+caz_portsmouth,Portsmouth CAZ (Class B),GB,2021-11-29,2019-01-01..2024-12-31,commercial_hgv_bus_class_B,False,anpr_camera,False,2,1,1,False,1,1,1,0,5120,5120,2372,19.618296012393728
+caz_bradford,Bradford CAZ (Class C+),GB,2022-09-26,2020-07-01..2025-09-30,commercial_hgv_lgv_class_C,False,anpr_camera,False,1,1,1,False,1,0,1,0,2676,2677,0,35.23943539854726
+caz_bristol,Bristol CAZ (Class D),GB,2022-11-28,2020-07-01..2025-09-30,cars_and_vans_class_D,True,anpr_camera,False,2,1,1,False,1,1,1,0,5417,5418,2630,25.054837033413186
+caz_tyneside,Tyneside/Newcastle CAZ (Class C),GB,2023-01-30,2020-07-01..2025-09-30,commercial_hgv_lgv_class_C,False,anpr_camera,False,2,1,1,False,1,1,0,1,5482,5482,2781,28.497791584679394
+caz_sheffield,Sheffield CAZ (Class C),GB,2023-02-27,2021-08-01..2025-09-30,commercial_hgv_lgv_class_C,False,anpr_camera,False,2,1,1,False,1,1,0,1,4930,4930,2688,26.60816881407066
+lez_glasgow,Glasgow LEZ (Scottish PCN Ban),GB,2023-06-01,2020-07-01..2025-09-30,scottish_lez_pcn_ban_all_vehicles,True,anpr_camera,False,3,3,3,False,2,1,2,1,8263,8263,2788,27.874520321529175
+lez_brussels,Brussels LEZ (Euro 4 Diesel 2022),BE,2022-01-01,2019-01-01..2024-12-31,cars_and_vans_lez,True,anpr_camera,False,10,10,10,False,1,9,1,9,22572,19337,14961,23.388594131117014
+lez_antwerp,Antwerp LEZ (Phase 2 Euro 4 Diesel 2020),BE,2020-01-01,2018-01-01..2022-12-31,cars_and_vans_lez,True,anpr_camera,False,10,4,4,False,1,9,1,3,17884,16986,4427,25.472318138401615
+lez_ghent,Ghent LEZ (Launch Euro 4 Diesel 2020),BE,2020-01-01,2018-01-01..2022-12-31,cars_and_vans_lez,True,anpr_camera,False,3,2,2,False,0,3,0,2,4610,4222,2402,20.128031688867022
+lez_lyon,Lyon ZFE-m (Crit'Air 5/NC Cars 2022),FR,2022-09-01,2020-07-01..2024-12-31,cars_and_vans_zfe,True,manual_sticker,False,7,5,6,False,2,5,1,4,15759,14059,6521,31.06146746141661
+lez_madrid,Madrid ZBE (M-30 A-Label Ban 2022–2023),ES,2022-01-01,2019-01-01..2023-12-31,cars_and_vans_lez,True,anpr_camera,False,26,10,10,False,9,17,7,3,60452,60452,32651,29.467302401309066
+lez_madrid_central_2018,Madrid Central LEZ (Nov 2018),ES,2018-11-30,2018-01-01..2020-02-29,cars_and_vans_lez,True,anpr_camera,False,26,1,1,False,9,17,0,1,60452,60452,32651,29.467302401309066
